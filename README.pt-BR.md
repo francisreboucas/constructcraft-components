@@ -50,7 +50,7 @@ As louças trazem as unidades Hunter de contribuição (NBR 8160) e os pesos rel
 
 ## Como a biblioteca é gerada
 
-Os componentes são escritos em JSON legível em [`sources/`](sources), no formato do comando `component_create` do motor. O [`tools/build.py`](tools/build.py) usa a própria linha de comando do ConstructCraft (`ccad`) para criar cada componente e salvá-lo como `.ccomp`; depois carrega cada arquivo num projeto novo para validá-lo e escreve o [`catalog.json`](catalog.json) e o [`CATALOG.md`](CATALOG.md), com o autor de cada componente tirado do [`authors.json`](authors.json). A CI roda a mesma verificação em cada pull request, com a versão fixada do ConstructCraft.
+Os componentes são escritos em JSON legível em [`sources/`](sources), no formato do comando `component_create` do motor. O [`tools/build.py`](tools/build.py) usa a própria linha de comando do ConstructCraft (`ccad`) para criar cada componente e salvá-lo como `.ccomp`; depois carrega cada arquivo num projeto novo para validá-lo e escreve o [`catalog.json`](catalog.json), o [`CATALOG.md`](CATALOG.md) e o [`CATALOG.en.md`](CATALOG.en.md), com o autor de cada componente tirado do [`authors.json`](authors.json) e os nomes e descrições em inglês do [`i18n/en.json`](i18n/en.json). A CI roda a mesma verificação em cada pull request, com a versão fixada do ConstructCraft.
 
 ```sh
 python tools/build.py --ccad caminho/do/ccad          # gera, valida e atualiza o catálogo
