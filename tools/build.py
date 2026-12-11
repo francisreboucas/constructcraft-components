@@ -38,6 +38,7 @@ SECTIONS = {
     "planting": "Paisagismo · Planting",
     "doors": "Portas · Doors",
     "windows": "Janelas · Windows",
+    "railings": "Guarda-corpos · Railings",
     "vehicles": "Veículos · Vehicles",
     "site": "Área externa · Site",
     "signage": "Sinalização · Signage",

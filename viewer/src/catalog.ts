@@ -18,6 +18,7 @@ export type FolderId =
   | 'planting'
   | 'doors'
   | 'windows'
+  | 'railings'
   | 'vehicles'
   | 'site'
   | 'signage'
@@ -40,6 +41,7 @@ const FOLDER_ORDER: readonly FolderId[] = [
   'planting',
   'doors',
   'windows',
+  'railings',
   'vehicles',
   'site',
   'signage',

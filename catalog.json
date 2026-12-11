@@ -6426,6 +6426,182 @@
       ]
     },
     {
+      "file": "components/railings/guarda-corpo-cabos.ccomp",
+      "thumbnail": "thumbnails/railings/guarda-corpo-cabos.png",
+      "component": "Guarda-corpo de cabos de aço",
+      "author": "Francis Rebouças",
+      "kind": "Generic",
+      "mep": null,
+      "parameters": [
+        "Comprimento",
+        "Altura",
+        "Fios",
+        "Diametro"
+      ],
+      "types": [
+        {
+          "name": "Cabos de aço 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1,
+            "Fios": 10.0,
+            "Diametro": 0.004
+          },
+          "description": "Montantes de inox 40x40 mm a cada 1,2 m no máximo, 10 cabos de aço inox Ø 4 mm tensionados por terminais rosqueados, corrimão de madeira 90x35 mm; elementos horizontais podem ser escalados: confira a NBR 14718 onde houver crianças; trechos de até 6 m"
+        },
+        {
+          "name": "Tubos horizontais 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1,
+            "Fios": 9.0,
+            "Diametro": 0.016
+          },
+          "description": "Montantes de inox 40x40 mm a cada 1,2 m no máximo, 9 tubos de inox Ø 16 mm passantes, corrimão de madeira 90x35 mm; elementos horizontais podem ser escalados: confira a NBR 14718 onde houver crianças; trechos de até 6 m"
+        }
+      ]
+    },
+    {
+      "file": "components/railings/guarda-corpo-gradil.ccomp",
+      "thumbnail": "thumbnails/railings/guarda-corpo-gradil.png",
+      "component": "Guarda-corpo de barras verticais",
+      "author": "Francis Rebouças",
+      "kind": "Generic",
+      "mep": null,
+      "parameters": [
+        "Comprimento",
+        "Altura"
+      ],
+      "types": [
+        {
+          "name": "Gradil 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1
+          },
+          "description": "Gradil de aço pintado: montantes 50x50 mm a cada 1,5 m no máximo sobre chapas chumbadas, corrimão chato 60x30 mm, barras 20x20 mm com vão livre de até 10 cm (NBR 14718); trechos de até 6 m"
+        },
+        {
+          "name": "Gradil 1,30 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.3
+          },
+          "description": "Gradil de aço pintado: montantes 50x50 mm a cada 1,5 m no máximo sobre chapas chumbadas, corrimão chato 60x30 mm, barras 20x20 mm com vão livre de até 10 cm (NBR 14718); trechos de até 6 m; altura para piscinas e mezaninos"
+        }
+      ]
+    },
+    {
+      "file": "components/railings/guarda-corpo-mureta.ccomp",
+      "thumbnail": "thumbnails/railings/guarda-corpo-mureta.png",
+      "component": "Guarda-corpo de mureta",
+      "author": "Francis Rebouças",
+      "kind": "Generic",
+      "mep": null,
+      "parameters": [
+        "Comprimento",
+        "Altura",
+        "AlturaMureta",
+        "Espessura",
+        "Complemento"
+      ],
+      "types": [
+        {
+          "name": "Mureta 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1,
+            "AlturaMureta": 1.1,
+            "Espessura": 0.15,
+            "Complemento": 0.0
+          },
+          "description": "Mureta de alvenaria rebocada, 15 cm, com peitoril de granito com pingadeiras"
+        },
+        {
+          "name": "Mureta 0,40 m com vidro",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1,
+            "AlturaMureta": 0.4,
+            "Espessura": 0.15,
+            "Complemento": 1.0
+          },
+          "description": "Mureta de alvenaria rebocada de 40 cm com peitoril de granito, vidro laminado temperado 8+8 mm em perfil U de alumínio e corrimão de inox até 1,10 m"
+        },
+        {
+          "name": "Mureta 0,40 m com gradil",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1,
+            "AlturaMureta": 0.4,
+            "Espessura": 0.15,
+            "Complemento": 2.0
+          },
+          "description": "Mureta de alvenaria rebocada de 40 cm com peitoril de granito, gradil de aço pintado com barras a cada 12 cm até 1,10 m"
+        }
+      ]
+    },
+    {
+      "file": "components/railings/guarda-corpo-vidro-perfil.ccomp",
+      "thumbnail": "thumbnails/railings/guarda-corpo-vidro-perfil.png",
+      "component": "Guarda-corpo de vidro autoportante",
+      "author": "Francis Rebouças",
+      "kind": "Generic",
+      "mep": null,
+      "parameters": [
+        "Comprimento",
+        "Altura"
+      ],
+      "types": [
+        {
+          "name": "Vidro autoportante 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1
+          },
+          "description": "Vidro laminado temperado 10+10 mm engastado em perfil U de alumínio fixado no piso, gaxetas e calços, corrimão de inox em U sobre o vidro; painéis de até 1,2 m, trechos de até 6 m"
+        },
+        {
+          "name": "Vidro autoportante 1,20 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.2
+          },
+          "description": "Vidro laminado temperado 10+10 mm engastado em perfil U de alumínio fixado no piso, gaxetas e calços, corrimão de inox em U sobre o vidro; painéis de até 1,2 m, trechos de até 6 m"
+        }
+      ]
+    },
+    {
+      "file": "components/railings/guarda-corpo-vidro-torres.ccomp",
+      "thumbnail": "thumbnails/railings/guarda-corpo-vidro-torres.png",
+      "component": "Guarda-corpo de vidro com torres",
+      "author": "Francis Rebouças",
+      "kind": "Generic",
+      "mep": null,
+      "parameters": [
+        "Comprimento",
+        "Altura"
+      ],
+      "types": [
+        {
+          "name": "Vidro com torres 1,10 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.1
+          },
+          "description": "Torres de inox Ø 2\" a cada 1,2 m no máximo, vidro laminado temperado 8+8 mm preso por presilhas de inox, corrimão tubular de inox Ø 2\"; trechos de até 6 m"
+        },
+        {
+          "name": "Vidro com torres 1,20 m",
+          "values": {
+            "Comprimento": 2.0,
+            "Altura": 1.2
+          },
+          "description": "Torres de inox Ø 2\" a cada 1,2 m no máximo, vidro laminado temperado 8+8 mm preso por presilhas de inox, corrimão tubular de inox Ø 2\"; trechos de até 6 m"
+        }
+      ]
+    },
+    {
       "file": "components/signage/numero-predial.ccomp",
       "thumbnail": "thumbnails/signage/numero-predial.png",
       "component": "Número predial",

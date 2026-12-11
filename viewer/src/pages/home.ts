@@ -46,6 +46,7 @@ const COVERS: Record<FolderId, string> = {
   planting: 'ipe-amarelo',
   doors: 'porta-abrir',
   windows: 'janela-veneziana',
+  railings: 'guarda-corpo-vidro-torres',
   vehicles: 'moto-custom',
   site: 'vaga-pcd',
   signage: 'placa-pare',

@@ -237,11 +237,18 @@ export const COMPONENT_NAMES_EN: Readonly<Record<string, string>> = {
   'site/vaga-pcd': 'Accessible parking space',
   'site/velocidade-piso': 'Speed limit floor marking',
 
+  'railings/guarda-corpo-cabos': 'Cable railing',
+  'railings/guarda-corpo-gradil': 'Picket railing',
+  'railings/guarda-corpo-mureta': 'Parapet wall railing',
+  'railings/guarda-corpo-vidro-perfil': 'Frameless glass railing',
+  'railings/guarda-corpo-vidro-torres': 'Glass railing with posts',
+
   'vehicles/bicicleta': 'Urban bicycle',
   'vehicles/caminhonete': 'Double-cab pickup',
   'vehicles/carro-hatch': 'Hatchback car',
   'vehicles/carro-sedan': 'Sedan car',
   'vehicles/carro-suv': 'Compact SUV',
+
   'vehicles/moto-custom': 'Cruiser motorcycle',
 
   'windows/janela-abrir': 'Wooden casement window',

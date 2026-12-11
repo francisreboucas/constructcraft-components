@@ -1,0 +1,2472 @@
+(
+  format_version: 1,
+  generator: "ConstructCraft 0.16.0",
+  component: "Guarda-corpo de cabos de aço",
+  def: (
+    kind: Generic,
+    params: [
+      (
+        name: "Comprimento",
+        value: 2.0,
+        kind: Length,
+        instance: true,
+      ),
+      (
+        name: "Altura",
+        value: 1.1,
+        kind: Length,
+        instance: false,
+      ),
+      (
+        name: "Fios",
+        value: 10.0,
+        kind: Number,
+        instance: false,
+      ),
+      (
+        name: "Diametro",
+        value: 0.004,
+        kind: Length,
+        instance: false,
+      ),
+    ],
+    items: [
+      (
+        name: "Corrimão",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(-0.045) + 0.008",
+              v: "(Altura - 0.035)",
+            ),
+            (
+              u: "0.045 - 0.008",
+              v: "(Altura - 0.035)",
+              radius: "0.008",
+            ),
+            (
+              u: "0.045",
+              v: "((Altura - 0.035)) + 0.008",
+            ),
+            (
+              u: "0.045",
+              v: "Altura - 0.008",
+              radius: "0.008",
+            ),
+            (
+              u: "0.045 - 0.008",
+              v: "Altura",
+            ),
+            (
+              u: "(-0.045) + 0.008",
+              v: "Altura",
+              radius: "0.008",
+            ),
+            (
+              u: "-0.045",
+              v: "Altura - 0.008",
+            ),
+            (
+              u: "-0.045",
+              v: "((Altura - 0.035)) + 0.008",
+              radius: "0.008",
+            ),
+          ],
+          offset: "-Comprimento/2",
+          depth: "Comprimento",
+        ),
+        material: "Madeira escura",
+        in_plan: true,
+      ),
+      (
+        name: "Montante 1",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02",
+          y: "-0.02",
+          z: "0.006",
+          width: "0.04",
+          depth: "0.04",
+          height: "(Altura - 0.035) - 0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 1",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05",
+          y: "-0.05",
+          z: "0",
+          width: "0.1",
+          depth: "0.1",
+          height: "0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 1.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035",
+          y: "-0.035",
+          z: "0.006",
+          radius: "0.0055",
+          height: "0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 1.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035",
+          y: "-0.035",
+          z: "0.006",
+          radius: "0.0055",
+          height: "0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 1.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035",
+          y: "0.035",
+          z: "0.006",
+          radius: "0.0055",
+          height: "0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 1.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02 + 0*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035",
+          y: "0.035",
+          z: "0.006",
+          radius: "0.0055",
+          height: "0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Montante 2",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(-0.02 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.006 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.04",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.04",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((Altura - 0.035) - 0.006)",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 2",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(-0.05 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.1",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.1",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 2.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 2.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 2.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 2.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*((-Comprimento/2 + 0.02 + 1*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 1 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Montante 3",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(-0.02 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.006 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.04",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.04",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((Altura - 0.035) - 0.006)",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 3",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(-0.05 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.1",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.1",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 3.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 3.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 3.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 3.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*((-Comprimento/2 + 0.02 + 2*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 2 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Montante 4",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(-0.02 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.006 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.04",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.04",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((Altura - 0.035) - 0.006)",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 4",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(-0.05 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.1",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.1",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 4.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 4.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 4.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 4.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*((-Comprimento/2 + 0.02 + 3*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 3 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Montante 5",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(-0.02 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.006 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.04",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.04",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((Altura - 0.035) - 0.006)",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 5",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(-0.05 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.1",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.1",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 5.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 5.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 5.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 5.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*((-Comprimento/2 + 0.02 + 4*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 4 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Montante 6",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.02 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(-0.02 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.006 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.04",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.04",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((Altura - 0.035) - 0.006)",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Chapa de base 6",
+        shape: Box(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) - 0.05 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(-0.05 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0 - (Altura/2))",
+          width: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.1",
+          depth: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.1",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.006",
+        ),
+        material: "Inox escovado",
+        in_plan: true,
+      ),
+      (
+        name: "Parafuso da base 6.1",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 6.2",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(-0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 6.3",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + 0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Parafuso da base 6.4",
+        shape: Cylinder(
+          x: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*((-Comprimento/2 + 0.02 + 5*((Comprimento - 0.04)/ceil((Comprimento - 0.04)/1.2))) + -0.035 - (-Comprimento/2 + 0.02))",
+          y: "0 + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.035 - 0)",
+          z: "(Altura/2) + (min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*(0.006 - (Altura/2))",
+          radius: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.0055",
+          height: "(min(1, max(0.001, ceil((Comprimento - 0.04)/1.2) - 5 + 1)))*0.004",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 1",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2))",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2)",
+            ),
+            (
+              u: "0 + ((Diametro/2))",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2)",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04 + 0.06",
+          depth: "Comprimento - 0.08 - 0.12",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 1",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.003)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.003)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04",
+          depth: "0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 1",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.006)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.006)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04",
+          depth: "0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 1",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.003)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.003)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+          ],
+          offset: "Comprimento/2 - 0.04 - 0.06",
+          depth: "0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 1",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.006)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.006)",
+              v: "(0.1 + 0*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+          ],
+          offset: "Comprimento/2 - 0.04 - 0.008",
+          depth: "0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 2",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2))",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2)",
+            ),
+            (
+              u: "0 + ((Diametro/2))",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2)",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04 + 0.06",
+          depth: "Comprimento - 0.08 - 0.12",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 2",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.003)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.003)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04",
+          depth: "0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 2",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.006)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.006)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+          ],
+          offset: "-Comprimento/2 + 0.04",
+          depth: "0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 2",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.003)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.003)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.003",
+            ),
+          ],
+          offset: "Comprimento/2 - 0.04 - 0.06",
+          depth: "0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 2",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "0 - ((Diametro/2) + 0.006)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+            (
+              u: "0 + ((Diametro/2) + 0.006)",
+              v: "(0.1 + 1*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1))",
+              radius: "(Diametro/2) + 0.006",
+            ),
+          ],
+          offset: "Comprimento/2 - 0.04 - 0.008",
+          depth: "0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 3",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 3 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 3 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 3",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 3 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 3 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 3",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 3 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 3 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 3",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 3 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 3 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 3",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 3 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 3 + 1)))*((0.1 + 2*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 3 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 3 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 3 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 4",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 4 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 4 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 4",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 4 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 4 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 4",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 4 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 4 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 4",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 4 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 4 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 4",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 4 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 4 + 1)))*((0.1 + 3*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 4 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 4 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 4 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 5",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 5 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 5 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 5",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 5 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 5 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 5",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 5 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 5 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 5",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 5 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 5 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 5",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 5 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 5 + 1)))*((0.1 + 4*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 5 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 5 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 5 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 6",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 6 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 6 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 6",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 6 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 6 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 6",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 6 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 6 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 6",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 6 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 6 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 6",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 6 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 6 + 1)))*((0.1 + 5*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 6 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 6 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 6 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 7",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 7 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 7 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 7",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 7 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 7 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 7",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 7 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 7 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 7",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 7 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 7 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 7",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 7 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 7 + 1)))*((0.1 + 6*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 7 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 7 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 7 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 8",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 8 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 8 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 8",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 8 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 8 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 8",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 8 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 8 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 8",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 8 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 8 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 8",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 8 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 8 + 1)))*((0.1 + 7*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 8 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 8 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 8 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 9",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 9 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 9 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 9",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 9 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 9 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 9",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 9 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 9 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 9",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 9 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 9 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 9",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 9 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 9 + 1)))*((0.1 + 8*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 9 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 9 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 9 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 10",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 10 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 10 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 10",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 10 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 10 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 10",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 10 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 10 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 10",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 10 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 10 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 10",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 10 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 10 + 1)))*((0.1 + 9*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 10 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 10 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 10 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 11",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 11 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 11 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 11",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 11 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 11 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 11",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 11 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 11 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 11",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 11 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 11 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 11",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 11 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 11 + 1)))*((0.1 + 10*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 11 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 11 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 11 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 12",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 12 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 12 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 12",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 12 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 12 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 12",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 12 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 12 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 12",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 12 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 12 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 12",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 12 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 12 + 1)))*((0.1 + 11*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 12 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 12 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 12 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 13",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 13 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 13 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 13",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 13 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 13 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 13",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 13 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 13 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 13",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 13 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 13 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 13",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 13 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 13 + 1)))*((0.1 + 12*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 13 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 13 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 13 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Fio 14",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2))",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2)))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2))",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 14 + 1)))*(-Comprimento/2 + 0.04 + 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 14 + 1)))*(Comprimento - 0.08 - 0.12)",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Terminal esquerdo 14",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 14 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 14 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal esquerdo 14",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 14 + 1)))*(-Comprimento/2 + 0.04 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 14 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+      (
+        name: "Terminal direito 14",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.003)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 14 + 1)))*(Comprimento/2 - 0.04 - 0.06 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 14 + 1)))*0.06",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+      ),
+      (
+        name: "Porca do terminal direito 14",
+        shape: Profile(
+          plane: Side,
+          points: [
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) - ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006)",
+            ),
+            (
+              u: "(0 + (min(1, max(0.001, Fios - 14 + 1)))*(0 - 0)) + ((min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006))",
+              v: "(Altura/2) + (min(1, max(0.001, Fios - 14 + 1)))*((0.1 + 13*(((Altura - 0.035) - 0.06) - 0.1)/(Fios - 1)) - (Altura/2))",
+              radius: "(min(1, max(0.001, Fios - 14 + 1)))*((Diametro/2) + 0.006)",
+            ),
+          ],
+          offset: "(-Comprimento/2 + 0.02) + (min(1, max(0.001, Fios - 14 + 1)))*(Comprimento/2 - 0.04 - 0.008 - (-Comprimento/2 + 0.02))",
+          depth: "(min(1, max(0.001, Fios - 14 + 1)))*0.008",
+        ),
+        material: "Inox escovado",
+        in_plan: false,
+        detail: (
+          coarse: false,
+          medium: false,
+          fine: true,
+        ),
+      ),
+    ],
+  ),
+  types: [
+    (
+      name: "Cabos de aço 1,10 m",
+      values: {
+        "Altura": 1.1,
+        "Comprimento": 2.0,
+        "Diametro": 0.004,
+        "Fios": 10.0,
+      },
+      info: (
+        type_mark: "",
+        description: "Montantes de inox 40x40 mm a cada 1,2 m no máximo, 10 cabos de aço inox Ø 4 mm tensionados por terminais rosqueados, corrimão de madeira 90x35 mm; elementos horizontais podem ser escalados: confira a NBR 14718 onde houver crianças; trechos de até 6 m",
+        manufacturer: "",
+        model: "",
+        url: "",
+        keynote: "",
+        classification: "",
+        fire_rating: "",
+        comments: "",
+        cost: None,
+      ),
+    ),
+    (
+      name: "Tubos horizontais 1,10 m",
+      values: {
+        "Altura": 1.1,
+        "Comprimento": 2.0,
+        "Diametro": 0.016,
+        "Fios": 9.0,
+      },
+      info: (
+        type_mark: "",
+        description: "Montantes de inox 40x40 mm a cada 1,2 m no máximo, 9 tubos de inox Ø 16 mm passantes, corrimão de madeira 90x35 mm; elementos horizontais podem ser escalados: confira a NBR 14718 onde houver crianças; trechos de até 6 m",
+        manufacturer: "",
+        model: "",
+        url: "",
+        keynote: "",
+        classification: "",
+        fire_rating: "",
+        comments: "",
+        cost: None,
+      ),
+    ),
+  ],
+  materials: [
+    (
+      name: "Madeira escura",
+      color: (92, 62, 40),
+      identity: (
+        description: "",
+        class: Wood,
+        comments: "",
+        keywords: "",
+        manufacturer: "",
+        model: "",
+        cost: None,
+        url: "",
+        keynote: "",
+        mark: "",
+      ),
+      graphics: (
+        use_appearance: false,
+        transparency: 0.0,
+        surface: (
+          foreground: r#None,
+          foreground_color: (0, 0, 0),
+          background: r#None,
+          background_color: (255, 255, 255),
+        ),
+        cut: (
+          foreground: r#None,
+          foreground_color: (0, 0, 0),
+          background: r#None,
+          background_color: (255, 255, 255),
+        ),
+      ),
+      appearance: (
+        color: (92, 62, 40),
+        finish: Satin,
+        description: "",
+      ),
+      physical: (
+        behavior: Isotropic,
+        density: None,
+        thermal_conductivity: None,
+        specific_heat: None,
+        thermal_expansion: None,
+        youngs_modulus: None,
+        poisson: None,
+        compressive_strength: None,
+        yield_strength: None,
+        tensile_strength: None,
+      ),
+    ),
+    (
+      name: "Inox escovado",
+      color: (198, 200, 203),
+      identity: (
+        description: "",
+        class: Metal,
+        comments: "",
+        keywords: "",
+        manufacturer: "",
+        model: "",
+        cost: None,
+        url: "",
+        keynote: "",
+        mark: "",
+      ),
+      graphics: (
+        use_appearance: false,
+        transparency: 0.0,
+        surface: (
+          foreground: r#None,
+          foreground_color: (0, 0, 0),
+          background: r#None,
+          background_color: (255, 255, 255),
+        ),
+        cut: (
+          foreground: r#None,
+          foreground_color: (0, 0, 0),
+          background: r#None,
+          background_color: (255, 255, 255),
+        ),
+      ),
+      appearance: (
+        color: (198, 200, 203),
+        finish: Satin,
+        description: "",
+      ),
+      physical: (
+        behavior: Isotropic,
+        density: None,
+        thermal_conductivity: None,
+        specific_heat: None,
+        thermal_expansion: None,
+        youngs_modulus: None,
+        poisson: None,
+        compressive_strength: None,
+        yield_strength: None,
+        tensile_strength: None,
+      ),
+    ),
+  ],
+)

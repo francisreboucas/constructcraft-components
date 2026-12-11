@@ -1,0 +1,477 @@
+{
+  "component": "Guarda-corpo de vidro autoportante",
+  "def": {
+    "kind": "Generic",
+    "params": [
+      {
+        "name": "Comprimento",
+        "value": 2.0,
+        "kind": "Length",
+        "instance": true
+      },
+      {
+        "name": "Altura",
+        "value": 1.1,
+        "kind": "Length",
+        "instance": false
+      }
+    ],
+    "items": [
+      {
+        "name": "Perfil de piso",
+        "shape": {
+          "Profile": {
+            "plane": "Side",
+            "points": [
+              {
+                "u": "-0.03",
+                "v": "0 + 0"
+              },
+              {
+                "u": "0.03",
+                "v": "0 + 0"
+              },
+              {
+                "u": "0.03",
+                "v": "0 + 0.11"
+              },
+              {
+                "u": "0.0165",
+                "v": "0 + 0.11"
+              },
+              {
+                "u": "0.0165",
+                "v": "0 + 0.012"
+              },
+              {
+                "u": "-0.0165",
+                "v": "0 + 0.012"
+              },
+              {
+                "u": "-0.0165",
+                "v": "0 + 0.11"
+              },
+              {
+                "u": "-0.03",
+                "v": "0 + 0.11"
+              }
+            ],
+            "offset": "-Comprimento/2 + 0.003",
+            "depth": "Comprimento - 0.006"
+          }
+        },
+        "material": "Alumínio anodizado",
+        "in_plan": true
+      },
+      {
+        "name": "Tampa do perfil de piso esquerda",
+        "shape": {
+          "Box": {
+            "x": "-Comprimento/2",
+            "y": "-0.03",
+            "z": "0",
+            "width": "0.003",
+            "depth": "0.06",
+            "height": "0.11"
+          }
+        },
+        "material": "Plástico preto",
+        "in_plan": false
+      },
+      {
+        "name": "Tampa do perfil de piso direita",
+        "shape": {
+          "Box": {
+            "x": "Comprimento/2 - 0.003",
+            "y": "-0.03",
+            "z": "0",
+            "width": "0.003",
+            "depth": "0.06",
+            "height": "0.11"
+          }
+        },
+        "material": "Plástico preto",
+        "in_plan": false
+      },
+      {
+        "name": "Gaxeta frontal",
+        "shape": {
+          "Box": {
+            "x": "-Comprimento/2 + 0.003",
+            "y": "-0.0165",
+            "z": "0 + 0.09",
+            "width": "Comprimento - 0.006",
+            "depth": "0.006",
+            "height": "0.02"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Calço de travamento frontal",
+        "shape": {
+          "Box": {
+            "x": "-Comprimento/2 + 0.003",
+            "y": "-0.0165",
+            "z": "0 + 0.022",
+            "width": "Comprimento - 0.006",
+            "depth": "0.006",
+            "height": "0.068"
+          }
+        },
+        "material": "Plástico preto",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Gaxeta posterior",
+        "shape": {
+          "Box": {
+            "x": "-Comprimento/2 + 0.003",
+            "y": "0.0105",
+            "z": "0 + 0.09",
+            "width": "Comprimento - 0.006",
+            "depth": "0.006",
+            "height": "0.02"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Calço de travamento posterior",
+        "shape": {
+          "Box": {
+            "x": "-Comprimento/2 + 0.003",
+            "y": "0.0105",
+            "z": "0 + 0.022",
+            "width": "Comprimento - 0.006",
+            "depth": "0.006",
+            "height": "0.068"
+          }
+        },
+        "material": "Plástico preto",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Corrimão",
+        "shape": {
+          "Profile": {
+            "plane": "Side",
+            "points": [
+              {
+                "u": "-0.021",
+                "v": "Altura - 0.04"
+              },
+              {
+                "u": "-0.0115",
+                "v": "Altura - 0.04"
+              },
+              {
+                "u": "-0.0115",
+                "v": "Altura - 0.008"
+              },
+              {
+                "u": "0.0115",
+                "v": "Altura - 0.008"
+              },
+              {
+                "u": "0.0115",
+                "v": "Altura - 0.04"
+              },
+              {
+                "u": "0.021",
+                "v": "Altura - 0.04"
+              },
+              {
+                "u": "0.021",
+                "v": "Altura - 0.012",
+                "radius": "0.03"
+              },
+              {
+                "u": "-0.021",
+                "v": "Altura - 0.012"
+              }
+            ],
+            "offset": "-Comprimento/2",
+            "depth": "Comprimento"
+          }
+        },
+        "material": "Inox escovado",
+        "in_plan": true
+      },
+      {
+        "name": "Vidro 1",
+        "shape": {
+          "Box": {
+            "x": "(-Comprimento/2 + 0.005 + 0*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004))",
+            "y": "-0.0105",
+            "z": "0 + 0.02",
+            "width": "((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2))",
+            "depth": "0.021",
+            "height": "Altura - 0.012 - 0 + 0.02"
+          }
+        },
+        "material": "Vidro temperado",
+        "in_plan": true
+      },
+      {
+        "name": "Calço de assentamento 1",
+        "shape": {
+          "Box": {
+            "x": "(-Comprimento/2 + 0.005 + 0*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) + 0.1",
+            "y": "-0.0105",
+            "z": "0 + 0.02 - 0.008",
+            "width": "((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) - 0.2",
+            "depth": "0.021",
+            "height": "0.008"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Vidro 2",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*((-Comprimento/2 + 0.005 + 1*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(0 + 0.02 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)))",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(Altura - 0.012 - 0 + 0.02)"
+          }
+        },
+        "material": "Vidro temperado",
+        "in_plan": true
+      },
+      {
+        "name": "Calço de assentamento 2",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*((-Comprimento/2 + 0.005 + 1*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) + 0.1 - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(0 + 0.02 - 0.008 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) - 0.2)",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 1)))*0.008"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Vidro 3",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*((-Comprimento/2 + 0.005 + 2*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(0 + 0.02 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)))",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(Altura - 0.012 - 0 + 0.02)"
+          }
+        },
+        "material": "Vidro temperado",
+        "in_plan": true
+      },
+      {
+        "name": "Calço de assentamento 3",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*((-Comprimento/2 + 0.005 + 2*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) + 0.1 - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(0 + 0.02 - 0.008 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) - 0.2)",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 2)))*0.008"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Vidro 4",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*((-Comprimento/2 + 0.005 + 3*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(0 + 0.02 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)))",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(Altura - 0.012 - 0 + 0.02)"
+          }
+        },
+        "material": "Vidro temperado",
+        "in_plan": true
+      },
+      {
+        "name": "Calço de assentamento 4",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*((-Comprimento/2 + 0.005 + 3*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) + 0.1 - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(0 + 0.02 - 0.008 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) - 0.2)",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 3)))*0.008"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      },
+      {
+        "name": "Vidro 5",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*((-Comprimento/2 + 0.005 + 4*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(0 + 0.02 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)))",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(Altura - 0.012 - 0 + 0.02)"
+          }
+        },
+        "material": "Vidro temperado",
+        "in_plan": true
+      },
+      {
+        "name": "Calço de assentamento 5",
+        "shape": {
+          "Box": {
+            "x": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*((-Comprimento/2 + 0.005 + 4*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) + 0.004)) + 0.1 - 0)",
+            "y": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(-0.0105 - 0)",
+            "z": "0 + (min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(0 + 0.02 - 0.008 - 0)",
+            "width": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*(((Comprimento - 0.01 - 0.004*(ceil(Comprimento/1.2) - 1))/ceil(Comprimento/1.2)) - 0.2)",
+            "depth": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*0.021",
+            "height": "(min(1, max(0.001, ceil(Comprimento/1.2) - 4)))*0.008"
+          }
+        },
+        "material": "Borracha",
+        "in_plan": false,
+        "detail": {
+          "coarse": false,
+          "medium": false,
+          "fine": true
+        }
+      }
+    ]
+  },
+  "types": [
+    {
+      "name": "Vidro autoportante 1,10 m",
+      "values": {
+        "Altura": 1.1
+      },
+      "info": {
+        "description": "Vidro laminado temperado 10+10 mm engastado em perfil U de alumínio fixado no piso, gaxetas e calços, corrimão de inox em U sobre o vidro; painéis de até 1,2 m, trechos de até 6 m"
+      }
+    },
+    {
+      "name": "Vidro autoportante 1,20 m",
+      "values": {
+        "Altura": 1.2
+      },
+      "info": {
+        "description": "Vidro laminado temperado 10+10 mm engastado em perfil U de alumínio fixado no piso, gaxetas e calços, corrimão de inox em U sobre o vidro; painéis de até 1,2 m, trechos de até 6 m"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "Alumínio anodizado",
+      "color": [
+        206,
+        208,
+        210
+      ],
+      "class": "Metal",
+      "finish": "Satin",
+      "transparency": 0
+    },
+    {
+      "name": "Plástico preto",
+      "color": [
+        34,
+        34,
+        37
+      ],
+      "class": "Plastic",
+      "finish": "Satin",
+      "transparency": 0
+    },
+    {
+      "name": "Borracha",
+      "color": [
+        30,
+        30,
+        30
+      ],
+      "class": "Plastic",
+      "finish": "Matte",
+      "transparency": 0
+    },
+    {
+      "name": "Inox escovado",
+      "color": [
+        198,
+        200,
+        203
+      ],
+      "class": "Metal",
+      "finish": "Satin",
+      "transparency": 0
+    },
+    {
+      "name": "Vidro temperado",
+      "color": [
+        205,
+        228,
+        232
+      ],
+      "class": "Glass",
+      "finish": "Polished",
+      "transparency": 0.7
+    }
+  ]
+}
