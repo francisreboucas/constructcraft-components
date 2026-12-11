@@ -1,6 +1,6 @@
 (
   format_version: 1,
-  generator: "ConstructCraft 0.12.0",
+  generator: "ConstructCraft 0.16.0",
   component: "Banqueta alta",
   def: (
     kind: Furniture,
@@ -410,6 +410,7 @@
         youngs_modulus: None,
         poisson: None,
         compressive_strength: None,
+        yield_strength: None,
         tensile_strength: None,
       ),
     ),
@@ -458,6 +459,7 @@
         youngs_modulus: None,
         poisson: None,
         compressive_strength: None,
+        yield_strength: None,
         tensile_strength: None,
       ),
     ),
@@ -506,6 +508,7 @@
         youngs_modulus: None,
         poisson: None,
         compressive_strength: None,
+        yield_strength: None,
         tensile_strength: None,
       ),
     ),

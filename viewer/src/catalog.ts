@@ -7,7 +7,6 @@
 
 import { libraryUrl } from './engine';
 import { lang, t } from './i18n';
-import { COMPONENT_NAMES_EN } from './i18n/components-en';
 
 export type FolderId =
   | 'furniture'
@@ -75,7 +74,12 @@ export interface CatalogType {
   name: string;
   /** Numbers for lengths, angles and numbers; texts for texts, choices and materials; booleans for yes/no. */
   values: Record<string, number | string | boolean>;
+  /** As written in the file (pt-BR). */
   description: string;
+  /** From the library's i18n/en.json, when it has one. */
+  description_en?: string;
+  /** The description in the page's language: `description`, or its English text. */
+  text: string;
 }
 
 /** One catalog entry as in catalog.json, plus its derived id. */
@@ -89,6 +93,8 @@ export interface CatalogEntry {
   file: string;
   /** Name of the component as written in its file (pt-BR). */
   component: string;
+  /** English name from the library's i18n/en.json, when it has one. */
+  componentEn?: string;
   /** Display name in the page's language: `component`, or its English name. */
   title: string;
   /** Who made the component; empty when the catalog does not say. */
@@ -119,11 +125,12 @@ const FILE_PATTERN = /^components\/([a-z0-9-]+)\/([a-z0-9-]+)\.ccomp$/;
 interface RawEntry {
   file: string;
   component: string;
+  component_en?: string;
   author?: string;
   kind: string;
   mep: Record<string, unknown> | null;
   parameters?: string[];
-  types?: CatalogType[];
+  types?: Omit<CatalogType, 'text'>[];
 }
 
 function parseCatalog(raw: unknown): Catalog {
@@ -144,12 +151,16 @@ function parseCatalog(raw: unknown): Catalog {
       slug,
       file: item.file,
       component: item.component,
-      title: (lang === 'en' && COMPONENT_NAMES_EN[`${folder}/${slug}`]) || item.component,
+      componentEn: item.component_en,
+      title: (lang === 'en' && item.component_en) || item.component,
       author: item.author ?? '',
       kind: item.kind,
       mep: item.mep ?? null,
       parameters: item.parameters ?? [],
-      types: item.types ?? [],
+      types: (item.types ?? []).map((type) => ({
+        ...type,
+        text: (lang === 'en' && type.description_en) || type.description,
+      })),
     };
     entries.push(entry);
     byId.set(entry.id, entry);

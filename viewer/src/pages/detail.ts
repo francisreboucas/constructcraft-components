@@ -241,7 +241,7 @@ function buildPanel(entry: CatalogEntry, onPickType: (index: number) => void) {
     fact.append(el('span', 'panel-author-label', label), el('span', 'panel-author-name', value));
     header.append(fact);
   }
-  const description = el('p', 'panel-text', entry.types[0]?.description ?? '');
+  const description = el('p', 'panel-text', entry.types[0]?.text ?? '');
   description.hidden = !description.textContent;
   header.append(description);
   const download = el('a', 'button-primary', t.detail.download);
@@ -275,7 +275,7 @@ function buildPanel(entry: CatalogEntry, onPickType: (index: number) => void) {
       const kinds = new Map(component.params.map((p) => [p.name, p.kind] as const));
       types.applyKinds(kinds);
       types.setShown(component.type_index);
-      description.textContent = entry.types[component.type_index]?.description ?? '';
+      description.textContent = entry.types[component.type_index]?.text ?? '';
       description.hidden = !description.textContent;
       const connectors = connectorsSection(component);
       connectorsSlot.replaceChildren(...(connectors ? [connectors] : []));

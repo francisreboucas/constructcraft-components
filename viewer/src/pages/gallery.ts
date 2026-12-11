@@ -26,9 +26,10 @@ const haystacks = new Map<string, string>();
 function haystack(entry: CatalogEntry): string {
   let text = haystacks.get(entry.id);
   if (text === undefined) {
-    const parts = [entry.title, entry.component];
+    // Both languages, so a search in either finds the component.
+    const parts = [entry.title, entry.component, entry.componentEn ?? ''];
     parts.push(entry.author);
-    for (const type of entry.types) parts.push(type.name, type.description);
+    for (const type of entry.types) parts.push(type.name, type.description, type.description_en ?? '');
     text = normalizeText(parts.join('\n'));
     haystacks.set(entry.id, text);
   }

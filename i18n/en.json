@@ -1,0 +1,1341 @@
+{
+  "format_version": 1,
+  "components": {
+    "casework/armario-aereo": {
+      "name": "Wall cabinet",
+      "description": "Wall-hung kitchen cabinet"
+    },
+    "casework/balcao-cozinha": {
+      "name": "Kitchen base cabinet",
+      "description": "Base cabinet with a granite countertop"
+    },
+    "casework/comoda": {
+      "name": "Dresser",
+      "types": {
+        "Cômoda 4 gavetas 80 cm": "Dresser with 4 drawers and a wooden top",
+        "Cômoda 5 gavetas 90 cm": "Tall dresser with 5 drawers and a wooden top",
+        "Cômoda 3 gavetas 120 cm": "Low, wide dresser with 3 drawers and a wooden top"
+      }
+    },
+    "casework/espelheira": {
+      "name": "Mirror cabinet",
+      "description": "Surface-mounted bathroom cabinet with two mirrored doors, glass shelves and an LED light"
+    },
+    "casework/estante": {
+      "name": "Bookcase",
+      "description": "Open bookcase with 5 shelves"
+    },
+    "casework/guarda-roupa": {
+      "name": "Wardrobe",
+      "description": "Wardrobe with hinged doors, a top luggage compartment, hanging rails, shelves and an inner drawer unit"
+    },
+    "doors/porta-abrir": {
+      "name": "Hinged door",
+      "description": "Single-leaf hinged door, wooden frame"
+    },
+    "doors/porta-abrir-dupla": {
+      "name": "Double hinged door",
+      "description": "Double-leaf hinged door, wooden frame"
+    },
+    "doors/porta-camarao": {
+      "name": "Bifold door",
+      "description": "Bifold door with two hinged leaves (louvred above, panelled below), folding to the left on a top track"
+    },
+    "doors/porta-correr": {
+      "name": "Sliding door",
+      "description": "Surface-mounted single-leaf sliding door"
+    },
+    "doors/porta-correr-dupla": {
+      "name": "Double sliding door",
+      "description": "Surface-mounted double-leaf sliding door, top track"
+    },
+    "doors/porta-janela-correr": {
+      "name": "Sliding patio door",
+      "description": "Two-leaf aluminium and glass sliding door, for a balcony or garden"
+    },
+    "doors/porta-pivotante": {
+      "name": "Pivot door",
+      "description": "Pivoting entrance door, grooved solid leaf, floor and top pivots, stainless steel tubular handle"
+    },
+    "doors/porta-vidro": {
+      "name": "Tempered glass door",
+      "description": "Hinged 10 mm tempered glass door, frameless, with 1101/1103 corner fittings, a 1520 lock and a tubular handle"
+    },
+    "doors/portao-basculante": {
+      "name": "Up-and-over garage door",
+      "description": "Counterweighted up-and-over garage door: U-section posts, steel tube leaf with cladding, arms, tracks and rollers"
+    },
+    "electrical/camera-cftv": {
+      "name": "CCTV bullet camera",
+      "description": "IP bullet security camera with infrared, junction box and articulated wall bracket; tilted 20° down"
+    },
+    "electrical/carregador-veicular": {
+      "name": "EV wall charger",
+      "description": "Single-phase 7.4 kW wall-mounted EV charger (wallbox; 32 A, 230 V) with a 5 m Type 2 cable coiled on its holder; dedicated circuit with a type A RCD and an SPD (NBR 5410, NBR 17019)"
+    },
+    "electrical/interruptor": {
+      "name": "Flush-mounted switch",
+      "types": {
+        "Interruptor simples 1 tecla": "One-way switch, 10 A",
+        "Interruptor simples 2 teclas": "One-way switch, 10 A, 2 gangs",
+        "Interruptor paralelo 1 tecla": "Two-way (three-way) switch, 10 A",
+        "Interruptor 3 teclas 4x4": "One-way switch, 10 A, 3 gangs"
+      }
+    },
+    "electrical/inversor-solar": {
+      "name": "Solar inverter",
+      "description": "Single-phase 5 kW grid-tied PV inverter with a finned heat sink, display and DC isolator, and a string box with SPD and fuses beside it; install in the shade with 30 cm clear all around"
+    },
+    "electrical/modulo-fotovoltaico": {
+      "name": "Solar PV module",
+      "description": "550 W monocrystalline PV module (2.28 x 1.13 m, 144 half cells) with an aluminium frame, on an aluminium mounting structure for the ground or a flat roof, tilted; repeat side by side to form the array"
+    },
+    "electrical/padrao-entrada": {
+      "name": "Utility service entrance",
+      "types": {
+        "Padrão de entrada monofásico": "Single-phase utility service entrance on a galvanised steel pole 6 m above ground, with a secondary rack and spool insulator, a polycarbonate meter box with a window and main breaker, a down conduit and a ground rod with an inspection box; check the local utility's standard",
+        "Padrão de entrada monofásico 7 m": "Single-phase service entrance with a pole 7 m above ground, for a higher street crossing"
+      }
+    },
+    "electrical/ponto-telecom": {
+      "name": "Telecom outlet",
+      "types": {
+        "Ponto de dados RJ45": "Cat6 network outlet in a 4x2 box",
+        "Ponto de TV": "Coaxial outlet for antenna/cable TV",
+        "Ponto dados + TV 4x4": "RJ45 and coaxial outlets in a 4x4 box"
+      }
+    },
+    "electrical/porteiro-eletronico": {
+      "name": "Video door phone",
+      "description": "Surface-mounted brushed aluminium video door phone outdoor station with camera, speaker, microphone, lit call button and rain hood; the indoor unit is inside the building"
+    },
+    "electrical/quadro-distribuicao": {
+      "name": "Distribution panel",
+      "types": {
+        "QD 12 disjuntores": "Flush-mounted distribution panel, 12 DIN modules",
+        "QD 24 disjuntores": "Flush-mounted distribution panel, 24 DIN modules",
+        "QD 36 disjuntores": "Flush-mounted distribution panel, 36 DIN modules"
+      }
+    },
+    "electrical/sensor-presenca": {
+      "name": "Ceiling occupancy sensor",
+      "description": "Surface-mounted passive infrared ceiling occupancy sensor, 360°, 6 m diameter coverage at 2.5 m height, with photocell and timer; switches the room's lighting"
+    },
+    "electrical/tue-1500va": {
+      "name": "Dedicated outlet 1500 VA",
+      "description": "Microwave, air conditioner up to 12,000 BTU/h, washing machine"
+    },
+    "electrical/tue-3500va": {
+      "name": "Dedicated outlet 3500 VA",
+      "description": "Electric oven, electric tap, 24,000 BTU/h air conditioner"
+    },
+    "electrical/tue-chuveiro-5500w": {
+      "name": "Electric shower point 5500 W",
+      "description": "Point for a 220 V electric shower; dedicated circuit"
+    },
+    "electrical/tue-chuveiro-7500w": {
+      "name": "Electric shower point 7500 W",
+      "description": "Point for a 220 V electric shower; dedicated circuit"
+    },
+    "electrical/tug-100va": {
+      "name": "General-purpose outlet 100 VA",
+      "types": {
+        "TUG 100 VA 4x2": "2P+E 10 A socket in a 4x2 box (NBR 14136)",
+        "TUG 100 VA 4x4 dupla": "Two 2P+E 10 A sockets in a 4x4 box"
+      }
+    },
+    "electrical/tug-600va": {
+      "name": "General-purpose outlet 600 VA",
+      "types": {
+        "TUG 600 VA 4x2": "2P+E 20 A socket for the kitchen and laundry (NBR 5410: first 3 at 600 VA)",
+        "TUG 600 VA 4x4 dupla": "Two 2P+E 20 A sockets in a 4x4 box"
+      }
+    },
+    "fire/abrigo-hidrante": {
+      "name": "Fire hose cabinet",
+      "types": {
+        "Abrigo de hidrante 90 x 60 x 17 cm": "Surface-mounted red-painted sheet steel cabinet, 90 x 60 x 17 cm, door with a glass window and INCÊNDIO (fire) lettered in red, with a 2 1/2\" angle globe valve and Storz adapter, a flaked 1 1/2\" hose and a nozzle (ABNT NBR 13714); the valve sits about 1.30 m above the floor; the two lines on the glass can be edited on each cabinet",
+        "Abrigo de hidrante 90 x 60 x 25 cm": "Deeper hydrant cabinet, for two hoses",
+        "Abrigo de hidrante 75 x 45 x 17 cm": "Hose reel or compact hydrant cabinet, 75 x 45 x 17 cm"
+      }
+    },
+    "fire/acionador-manual": {
+      "name": "Manual call point",
+      "types": {
+        "Acionador manual 88 x 88 mm": "Surface-mounted red manual fire alarm call point, 88 x 88 mm, with a white frangible window (ABNT NBR 17240), 1.15 m above the floor (between 0.90 and 1.35 m); the texts on the body and the window can be edited on each call point",
+        "Acionador manual 125 x 125 mm": "Manual call point, 125 x 125 mm"
+      }
+    },
+    "fire/bloco-autonomo-farois": {
+      "name": "Twin-spot emergency light",
+      "types": {
+        "Bloco autônomo 2 faróis 1200 lm": "Self-contained emergency lighting unit with two LED spotlights, 1200 lm, internal battery, charge and battery LEDs (ABNT NBR 10898), for garages, warehouses and circulation areas, 2.30 m above the floor",
+        "Bloco autônomo 2 faróis 3000 lm": "Larger self-contained unit, 3000 lm"
+      }
+    },
+    "fire/central-alarme": {
+      "name": "Fire alarm control panel",
+      "types": {
+        "Central de alarme 12 laços": "Conventional 12-zone fire alarm control panel, red 36 x 30 x 9 cm metal box, display, status LEDs and keypad (ABNT NBR 17240), 1.30 m above the floor; the two lines of text on the cover can be edited on each panel",
+        "Central de alarme endereçável": "Larger addressable fire alarm control panel, 48 x 40 x 12 cm"
+      }
+    },
+    "fire/detector-incendio": {
+      "name": "Fire detector",
+      "types": {
+        "Detector de fumaça óptico": "Optical (photoelectric) point smoke detector, Ø 10 cm, on a surface-mounted base fixed to the ceiling (z = 0), with an indicator LED (ABNT NBR 17240)",
+        "Detector de temperatura": "Rate-of-rise point heat detector with the thermistor protected in the centre, for kitchens and garages"
+      }
+    },
+    "fire/extintor": {
+      "name": "Portable fire extinguisher",
+      "types": {
+        "Extintor PQS ABC 6 kg": "Portable ABC dry chemical powder fire extinguisher, 6 kg (ABNT NBR 15808), with pressure gauge and hose, hung on the wall by its bracket with the bottom 90 cm above the floor (the top at most 1.60 m, ABNT NBR 12693); with Elevacao below 30 cm it stands on a floor stand; the floor marking (a red square with a yellow border) can be turned on for each extinguisher",
+        "Extintor PQS ABC 4 kg": "Portable ABC dry chemical powder fire extinguisher, 4 kg",
+        "Extintor PQS ABC 12 kg": "Portable ABC dry chemical powder fire extinguisher, 12 kg",
+        "Extintor CO2 6 kg": "Portable carbon dioxide fire extinguisher (classes B and C), 6 kg, with hose and horn, no pressure gauge",
+        "Extintor água pressurizada 10 L": "Portable pressurised water fire extinguisher (class A), 10 L"
+      }
+    },
+    "fire/hidrante-coluna": {
+      "name": "Pillar fire hydrant",
+      "types": {
+        "Hidrante de coluna 80 cm": "Red-painted cast iron pillar fire hydrant, 80 cm above the sidewalk, with two 2 1/2\" side outlets and one 4\" front outlet (towards -Y, facing the street) with caps, and a flange and bolts at the base",
+        "Hidrante de coluna 1,00 m": "Pillar hydrant, 1.00 m"
+      }
+    },
+    "fire/hidrante-recalque": {
+      "name": "Fire department connection",
+      "types": {
+        "Recalque de passeio 40 x 60 cm": "Sidewalk fire department connection (ABNT NBR 13714): 40 x 60 cm masonry box, 45 cm deep, with a gravel bed, a 2 1/2\" globe valve and Storz adapter with cap, and a red metal lid lettered INCÊNDIO (fire), editable on each connection; the pipe runs towards +Y, to the building; the lid is at floor level (z = 0)",
+        "Recalque de passeio 50 x 70 cm": "Fire department connection with a 50 x 70 cm box"
+      }
+    },
+    "fire/luminaria-emergencia": {
+      "name": "Emergency light",
+      "types": {
+        "Luminária de emergência 30 LEDs": "Self-contained surface-mounted emergency light, 30 LEDs, 2 W, 100 lm, with battery, charge LED and test button (ABNT NBR 10898), 2.20 m above the floor",
+        "Luminária de emergência 60 LEDs": "Self-contained emergency light, 60 LEDs, 4 W, 200 lm"
+      }
+    },
+    "fire/sirene-audiovisual": {
+      "name": "Fire alarm sounder beacon",
+      "description": "Wall-mounted fire alarm sounder beacon: red siren and strobe with a red lens, 2.30 m above the floor (ABNT NBR 17240); the lens text (FOGO, FIRE, ALARME...) can be edited on each sounder"
+    },
+    "fire/sprinkler": {
+      "name": "Fire sprinkler",
+      "types": {
+        "Sprinkler pendente 1/2\" K 80 68 °C": "Standard-response pendent sprinkler, 1/2\" thread, K-factor 80, red 68 °C glass bulb, with a chrome escutcheon (ABNT NBR 10897); hanging from the ceiling (z = 0), the branch line above",
+        "Sprinkler pendente 3/4\" K 115 68 °C": "Pendent sprinkler, 3/4\" thread, K-factor 115"
+      }
+    },
+    "furniture/air-fryer": {
+      "name": "Air fryer",
+      "types": {
+        "Air fryer 4 L": "4-litre oil-free air fryer with a digital panel and a drawer with a non-stick basket",
+        "Air fryer 7 L": "7-litre oil-free air fryer with a digital panel and a drawer with a non-stick basket"
+      }
+    },
+    "furniture/ar-condicionado-cassete": {
+      "name": "Ceiling cassette air conditioner",
+      "description": "Four-way cassette air conditioner indoor unit, body recessed in the ceiling, panel with return grille and louvres"
+    },
+    "furniture/ar-condicionado-split-condensadora": {
+      "name": "Split air conditioner - outdoor unit",
+      "types": {
+        "Condensadora split 9.000 a 12.000 BTU": "Outdoor unit, 9,000 to 12,000 BTU/h, 70 x 26 x 50 cm",
+        "Condensadora split 18.000 a 24.000 BTU": "Outdoor unit, 18,000 to 24,000 BTU/h, 85 x 32 x 60 cm"
+      }
+    },
+    "furniture/ar-condicionado-split-evaporadora": {
+      "name": "Split air conditioner - indoor unit",
+      "types": {
+        "Evaporadora split 9.000 a 12.000 BTU": "Wall-mounted (hi-wall) indoor unit, 9,000 to 12,000 BTU/h, 80 x 20 x 29 cm",
+        "Evaporadora split 18.000 a 24.000 BTU": "Wall-mounted (hi-wall) indoor unit, 18,000 to 24,000 BTU/h, 105 x 23 x 33 cm"
+      }
+    },
+    "furniture/armario-aco": {
+      "name": "Two-door steel cabinet",
+      "description": "Two-door steel cabinet with adjustable shelves, ventilation louvres in the doors and a handle with lock"
+    },
+    "furniture/armario-vestiario": {
+      "name": "Steel locker",
+      "description": "Steel changing-room locker with four doors per column, ventilation louvres, padlock hasps and a base"
+    },
+    "furniture/arquivo-aco": {
+      "name": "Steel filing cabinet",
+      "types": {
+        "Arquivo de aço 4 gavetas": "Steel filing cabinet with four drawers for hanging files on telescopic runners, label holders, handles and a central lock for all drawers",
+        "Arquivo de aço 4 gavetas ofício": "Steel filing cabinet with four drawers for hanging files on telescopic runners, label holders, handles and a central lock for all drawers; for legal-size files"
+      }
+    },
+    "furniture/balcao-atendimento": {
+      "name": "Reception counter",
+      "description": "Melamine reception counter with a transaction top at 1.10 m, a work surface at 0.75 m behind it and a 0.90 m lowered accessible section with its top at 0.85 m and knee clearance (NBR 9050)"
+    },
+    "furniture/banqueta-alta": {
+      "name": "Bar stool",
+      "types": {
+        "Banqueta alta 75 cm (balcão)": "Painted steel stool with an upholstered Ø36 cm round seat, four splayed legs and a footrest ring; for counters at 1.05 m",
+        "Banqueta alta 65 cm (cozinha)": "Painted steel stool with an upholstered Ø36 cm round seat, four splayed legs and a footrest ring; for counters at 0.90 m"
+      }
+    },
+    "furniture/barra-apoio-l": {
+      "name": "L-shaped grab bar",
+      "types": {
+        "Barra de apoio em L 70 x 70 cm": "L-shaped 35 mm stainless steel grab bar, 70 cm horizontal and 70 cm vertical, 4 cm from the wall (ABNT NBR 9050), for shower stalls; the horizontal part 75 cm above the floor",
+        "Barra de apoio em L 60 x 60 cm": "L-shaped grab bar, 60 x 60 cm"
+      }
+    },
+    "furniture/barra-apoio-reta": {
+      "name": "Straight grab bar",
+      "types": {
+        "Barra de apoio reta 80 cm": "Straight 35 mm stainless steel grab bar, 80 cm, 4 cm from the wall, fixed by flanges at the ends (ABNT NBR 9050), its axis 75 cm above the floor",
+        "Barra de apoio reta 40 cm": "Straight grab bar, 40 cm, for washbasins and doors",
+        "Barra de apoio reta 60 cm": "Straight grab bar, 60 cm",
+        "Barra de apoio reta 90 cm": "Straight grab bar, 90 cm, for the side wall of the toilet"
+      }
+    },
+    "furniture/beliche": {
+      "name": "Bunk bed",
+      "types": {
+        "Beliche solteiro 88x188": "Bunk bed for two 88 x 188 cm single mattresses",
+        "Beliche solteiro 78x188": "Narrow bunk bed for two 78 x 188 cm single mattresses"
+      }
+    },
+    "furniture/box-vidro": {
+      "name": "Glass shower enclosure",
+      "description": "Front sliding shower screen, 8 mm clear tempered glass, exposed rollers and aluminium profiles, between walls"
+    },
+    "furniture/cabide": {
+      "name": "Double wall hook",
+      "description": "Double wall hook for towels and bathrobes, chrome-plated brass, concealed fixing; Elevacao is the height of the flange"
+    },
+    "furniture/cadeira": {
+      "name": "Chair with backrest",
+      "types": {
+        "Cadeira de jantar": "Chair with an upholstered seat",
+        "Cadeira de escritório": "Work chair"
+      }
+    },
+    "furniture/cadeira-escritorio": {
+      "name": "Office swivel chair",
+      "description": "Generic office swivel chair: five-star nylon base with twin-wheel castors, gas lift, synchro mechanism, upholstered seat and back with lumbar support, and T-arms; base 0.66 m across, seat at 0.48 m, 1.05 m tall (front towards -Y)"
+    },
+    "furniture/cafeteira": {
+      "name": "Electric coffee maker",
+      "types": {
+        "Cafeteira 15 xícaras (0,6 L)": "Electric drip coffee maker with a glass carafe for 15 cups (0.6 L) and a warming plate",
+        "Cafeteira 30 xícaras (1,2 L)": "Electric drip coffee maker with a glass carafe for 30 cups (1.2 L) and a warming plate"
+      }
+    },
+    "furniture/cama": {
+      "name": "Bed with headboard",
+      "types": {
+        "Cama solteiro 88x188": "Single mattress",
+        "Cama viúvo 128x188": "Three-quarter mattress",
+        "Cama casal 138x188": "Standard double mattress",
+        "Cama queen 158x198": "Queen size mattress",
+        "Cama king 193x203": "King size mattress"
+      }
+    },
+    "furniture/cama-hospitalar": {
+      "name": "Hospital bed",
+      "description": "Painted steel Fowler hospital bed with removable head and foot boards, folding side rails, D33 foam mattress, 5\" braked castors and an IV pole; 2.10 x 1.00 m"
+    },
+    "furniture/checkout": {
+      "name": "Supermarket checkout",
+      "types": {
+        "Caixa de supermercado 2,4 m": "Supermarket checkout with an infeed belt, barcode scanner, point-of-sale terminal, cash drawer, operator's stool and bagging table",
+        "Caixa de supermercado 3,0 m": "Checkout with a longer belt"
+      }
+    },
+    "furniture/coifa-parede": {
+      "name": "Wall-mounted range hood",
+      "types": {
+        "Coifa de parede 60 cm": "Stainless steel pyramid wall-mounted range hood, 60 x 48 cm, telescopic chimney, 3 speeds, metal filters and LED",
+        "Coifa de parede 90 cm": "Stainless steel pyramid wall-mounted range hood, 90 x 50 cm, telescopic chimney, 3 speeds, metal filters and LED"
+      }
+    },
+    "furniture/conjunto-escolar": {
+      "name": "School desk and chair",
+      "types": {
+        "Conjunto escolar CJA-06 (adulto)": "School desk and chair set of steel tube with a laminate-faced MDF top, book rack, and polypropylene seat and back; size 6, for students 1.59 to 1.88 m tall (NBR 14006)",
+        "Conjunto escolar CJA-04": "School desk and chair set of steel tube with a laminate-faced MDF top, book rack, and polypropylene seat and back; size 4, for students 1.33 to 1.59 m tall",
+        "Conjunto escolar CJA-03": "School desk and chair set of steel tube with a laminate-faced MDF top, book rack, and polypropylene seat and back; size 3, for students 1.19 to 1.42 m tall"
+      }
+    },
+    "furniture/cooktop-4-bocas": {
+      "name": "Gas cooktop",
+      "types": {
+        "Cooktop 4 bocas 60 cm": "Black tempered glass gas cooktop, 4 burners (1 rapid, 2 semi-rapid, 1 auxiliary), 60 x 51 cm, 56 x 48 cm cutout; cast iron grates, automatic ignition",
+        "Cooktop 5 bocas 75 cm": "Black tempered glass gas cooktop, 5 burners with a central triple-flame burner, 75 x 51 cm, 71 x 48 cm cutout; cast iron grates, automatic ignition"
+      }
+    },
+    "furniture/criado-mudo": {
+      "name": "Nightstand",
+      "description": "Bedside table with a drawer"
+    },
+    "furniture/depurador-ar": {
+      "name": "Recirculating range hood",
+      "types": {
+        "Depurador de ar 60 cm": "Slim under-cabinet range hood, 60 x 47.5 x 12 cm, 3 speeds, washable metal filters, LED lighting, Ø 12 cm outlet (ducted or recirculating)",
+        "Depurador de ar 80 cm": "Slim under-cabinet range hood, 80 x 47.5 x 12 cm, 3 speeds, washable metal filters, LED lighting, Ø 12 cm outlet (ducted or recirculating)"
+      }
+    },
+    "furniture/dispenser-sabonete": {
+      "name": "Liquid soap dispenser",
+      "description": "800 ml wall dispenser for liquid soap or hand sanitiser gel, white ABS plastic with a smoked window and a push button; Elevacao is the height of the base (NBR 9050: control between 0.80 m and 1.20 m)"
+    },
+    "furniture/divisoria-escritorio": {
+      "name": "Office partition panel",
+      "description": "Free-standing office partition panel: aluminium frame, fabric-covered acoustic panel, a glass strip at the top (on panels over 1.25 m) and two steel feet with levelling glides"
+    },
+    "furniture/escrivaninha": {
+      "name": "Desk",
+      "description": "Desk with a drawer unit"
+    },
+    "furniture/estacao-trabalho": {
+      "name": "Office workstation",
+      "description": "Office workstation: melamine top with a rounded front edge, steel T-legs with levelling glides, a cable tray, a perforated sheet modesty panel and a fabric screen on the top"
+    },
+    "furniture/estante-aco": {
+      "name": "Steel shelving unit",
+      "types": {
+        "Estante de aço 92 x 30 x 198 cm": "Steel shelving with perforated angle posts, five reinforced shelves and plastic feet, 50 kg load per shelf",
+        "Estante de aço 92 x 40 x 198 cm": "Steel shelving with perforated angle posts, five reinforced shelves and plastic feet, 50 kg load per shelf",
+        "Estante de aço 92 x 60 x 198 cm": "Steel shelving with perforated angle posts, five reinforced shelves and plastic feet, 50 kg load per shelf; for storerooms"
+      }
+    },
+    "furniture/exaustor-banheiro": {
+      "name": "Bathroom extract fan",
+      "description": "Axial ceiling extract fan for windowless bathrooms, 150 m³/h, square grille and a 100 mm duct to the facade or shaft; switched with the light or by a humidity sensor"
+    },
+    "furniture/fogao-4-bocas": {
+      "name": "4-burner stove",
+      "description": "Freestanding gas stove with 4 burners, oven, glass lid and automatic ignition"
+    },
+    "furniture/forno-eletrico-embutir": {
+      "name": "Built-in electric oven",
+      "types": {
+        "Forno elétrico de embutir 60 cm 70 L": "Multifunction built-in electric oven, 59.5 x 59.5 cm front, 57 cm deep, 70 L, for a 56 cm niche",
+        "Forno elétrico de embutir 90 cm 115 L": "Multifunction built-in electric oven, 89.5 x 59.5 cm front, 57 cm deep, 115 L, for an 86 cm niche"
+      }
+    },
+    "furniture/gaveteiro-volante": {
+      "name": "Mobile pedestal",
+      "description": "Mobile office pedestal: two drawers and a deep drawer for hanging files, a lock for all three drawers, aluminium handles and four twin-wheel castors; fits under the workstation"
+    },
+    "furniture/geladeira-duplex": {
+      "name": "Top-freezer refrigerator",
+      "description": "Frost-free two-door refrigerator with the freezer on top, glass shelves and drawers"
+    },
+    "furniture/gondola": {
+      "name": "Double-sided shop gondola",
+      "description": "Double-sided painted steel gondola with perforated backs, a base and four shelves on each side with price label holders"
+    },
+    "furniture/lava-loucas": {
+      "name": "Dishwasher",
+      "types": {
+        "Lava-louças 60 cm 14 serviços": "Freestanding or under-counter built-in dishwasher, 60 x 60 x 85 cm, 14 place settings, stainless steel drop-down door",
+        "Lava-louças 45 cm 10 serviços": "Compact freestanding or under-counter built-in dishwasher, 45 x 60 x 85 cm, 10 place settings, stainless steel drop-down door"
+      }
+    },
+    "furniture/liquidificador": {
+      "name": "Blender",
+      "types": {
+        "Liquidificador 2 L": "Countertop blender with a 2-litre jar, speed selector and pulse function",
+        "Liquidificador 3 L": "Countertop blender with a 3-litre jar, speed selector and pulse function"
+      }
+    },
+    "furniture/longarina": {
+      "name": "Waiting room bench",
+      "description": "Waiting room beam seating with polypropylene seats and backs on a steel beam with two T-legs and armrests at the ends"
+    },
+    "furniture/mesa-centro": {
+      "name": "Coffee table",
+      "types": {
+        "Mesa de centro 100x60 vidro": "Coffee table with a tempered glass top and a slatted shelf",
+        "Mesa de centro 80x80 madeira": "Square coffee table with a wooden top",
+        "Mesa de centro 120x70 vidro": "Coffee table with a tempered glass top and a slatted shelf"
+      }
+    },
+    "furniture/mesa-redonda": {
+      "name": "Round table",
+      "types": {
+        "Mesa redonda Ø90": "Round table, 4 seats",
+        "Mesa redonda Ø120": "Round table, 6 seats"
+      }
+    },
+    "furniture/mesa-restaurante": {
+      "name": "Restaurant table with chairs",
+      "description": "Restaurant table with a wooden top on a cast iron pedestal base, and steel chairs with wooden seats and backs"
+    },
+    "furniture/mesa-retangular": {
+      "name": "Rectangular table",
+      "types": {
+        "Mesa retangular 120x80": "Dining table, 4 seats",
+        "Mesa retangular 160x90": "Dining table, 6 seats",
+        "Mesa retangular 200x100": "Dining table, 8 seats",
+        "Mesa retangular 240x100": "Dining table, 10 seats"
+      }
+    },
+    "furniture/mesa-reuniao": {
+      "name": "Meeting table",
+      "description": "Office meeting table: melamine top with rounded corners and edge banding, two steel T-legs joined by a beam, a cable tray and a power box with a flip-up lid in the middle of the top"
+    },
+    "furniture/micro-ondas": {
+      "name": "Microwave oven",
+      "description": "Countertop microwave oven with a turntable and a digital panel"
+    },
+    "furniture/papeleira": {
+      "name": "Toilet roll holder",
+      "description": "Open-arm wall toilet roll holder, chrome-plated brass, with a roll of toilet paper; Elevacao is the height of the roll's axis (NBR 9050: between 0.50 m and 0.60 m, within reach of the toilet)"
+    },
+    "furniture/poltrona": {
+      "name": "Wooden armchair",
+      "types": {
+        "Poltrona de madeira 72 cm": "Armchair with an exposed wooden frame and loose cushions",
+        "Poltrona de madeira 82 cm": "Wide armchair with an exposed wooden frame"
+      }
+    },
+    "furniture/prateleira-vidro": {
+      "name": "Glass bathroom shelf",
+      "description": "8 mm tempered glass bathroom shelf with polished edges, and brackets and a front rail of chrome-plated brass"
+    },
+    "furniture/quadro-branco": {
+      "name": "Whiteboard",
+      "types": {
+        "Quadro branco 200 x 120 cm": "Glossy melamine whiteboard with an anodised aluminium frame and a marker tray",
+        "Quadro branco 120 x 90 cm": "Glossy melamine whiteboard with an anodised aluminium frame and a marker tray",
+        "Quadro branco 300 x 120 cm": "Glossy melamine whiteboard with an anodised aluminium frame and a marker tray; for classrooms"
+      }
+    },
+    "furniture/secadora-roupas": {
+      "name": "Clothes dryer",
+      "types": {
+        "Secadora 10 kg 60 x 65 x 85 cm": "Freestanding condenser clothes dryer, 10 kg; provide a 2000 VA dedicated outlet and room ventilation",
+        "Secadora 8 kg compacta 60 x 56 x 85 cm": "Compact freestanding clothes dryer, 8 kg; provide a 1600 VA dedicated outlet and room ventilation"
+      }
+    },
+    "furniture/sofa": {
+      "name": "Upholstered sofa",
+      "types": {
+        "Poltrona 85 cm": "1-seat armchair",
+        "Sofá 2 lugares 160 cm": "2-seat sofa",
+        "Sofá 3 lugares 210 cm": "3-seat sofa",
+        "Sofá 4 lugares 260 cm": "4-seat sofa"
+      }
+    },
+    "furniture/toalheiro": {
+      "name": "Towel rail",
+      "types": {
+        "Toalheiro barra 60 cm": "Wall-mounted towel bar, chrome-plated brass, concealed fixing",
+        "Toalheiro argola": "Wall-mounted towel ring for a hand towel, chrome-plated brass",
+        "Toalheiro barra 40 cm": "Wall-mounted towel bar, chrome-plated brass, concealed fixing"
+      }
+    },
+    "furniture/tv-rack": {
+      "name": "TV with stand",
+      "types": {
+        "TV 55\" com rack 180 cm": "180 cm TV stand with a door, an open niche and drawers, and a 55\" flat-screen TV",
+        "TV 43\" com rack 136 cm": "136 cm TV stand with a door, an open niche and drawers, and a 43\" flat-screen TV"
+      }
+    },
+    "lighting/arandela-led": {
+      "name": "LED wall light",
+      "types": {
+        "Arandela LED 20 VA": "Indoor wall light",
+        "Arandela externa LED 20 VA": "Wall light, IP65"
+      }
+    },
+    "lighting/arandela-tartaruga": {
+      "name": "Outdoor bulkhead light",
+      "description": "Cast aluminium bulkhead light with a guard and an opal diffuser, 12 W LED, IP65, for outdoor areas"
+    },
+    "lighting/balizador-jardim": {
+      "name": "Garden bollard light",
+      "description": "Painted aluminium garden bollard light with a louvred head that directs the light downwards, 10 W LED, IP65"
+    },
+    "lighting/balizador-parede": {
+      "name": "Recessed step light",
+      "description": "Wall-recessed LED step light with louvres that direct the light downwards, painted aluminium, 3 W, IP65; for stairs and paths"
+    },
+    "lighting/embutido-piso": {
+      "name": "In-ground uplight",
+      "types": {
+        "Embutido de piso Ø12 cm": "In-ground LED uplight with a stainless steel ring and tempered glass, 7 W, 30° beam, IP67, walk-over",
+        "Embutido de piso Ø18 cm": "In-ground LED uplight with a stainless steel ring and tempered glass, 15 W, 30° beam, IP67, walk-over"
+      }
+    },
+    "lighting/espeto-jardim": {
+      "name": "Garden spike spotlight",
+      "types": {
+        "Espeto de jardim 60°": "Aluminium garden spike with a 7 W LED spotlight, 24° beam, anti-glare cowl and swivel joint, IP65",
+        "Espeto de jardim 30°": "Aluminium garden spike with a 7 W LED spotlight, 24° beam, anti-glare cowl and swivel joint, IP65; for facades and walls",
+        "Espeto de jardim 85°": "Aluminium garden spike with a 7 W LED spotlight, 24° beam, anti-glare cowl and swivel joint, IP65; for trees and palms"
+      }
+    },
+    "lighting/luminaria-linear": {
+      "name": "Linear LED light",
+      "description": "Surface-mounted light, 40 VA design load"
+    },
+    "lighting/pendente": {
+      "name": "Pendant light",
+      "description": "Pendant light over a table or counter"
+    },
+    "lighting/plafon": {
+      "name": "Ceiling light",
+      "description": "Ceiling light point"
+    },
+    "lighting/poste-jardim": {
+      "name": "Garden lamp post",
+      "types": {
+        "Poste de jardim com lanterna 2,5 m": "Black-painted cast aluminium garden lamp post, square base set in concrete, fluted column and a glass lantern head, 15 W LED",
+        "Poste de jardim com globo 2,5 m": "Black-painted cast aluminium garden lamp post, square base set in concrete, fluted column and an opal polycarbonate Ø30 cm globe head, 15 W LED",
+        "Poste de jardim com lanterna 3,0 m": "Black-painted cast aluminium garden lamp post, square base set in concrete, fluted column and a glass lantern head, 20 W LED"
+      }
+    },
+    "lighting/refletor-led": {
+      "name": "LED floodlight",
+      "description": "Die-cast aluminium LED floodlight with tempered glass and a swivel bracket, IP66, for facades, walls and yards"
+    },
+    "lighting/spot-embutido": {
+      "name": "Recessed LED spot",
+      "types": {
+        "Spot LED Ø10": "Spotlight recessed in a plasterboard ceiling, up to 18 VA",
+        "Downlight LED Ø17": "Downlight recessed in a plasterboard ceiling, up to 18 VA"
+      }
+    },
+    "lighting/ventilador-teto": {
+      "name": "Ceiling fan with light",
+      "types": {
+        "Ventilador de teto 4 pás 130 cm": "Ceiling fan with 4 blades and a frosted glass light; motor and lamps, 150 VA",
+        "Ventilador de teto 3 pás 105 cm": "Ceiling fan with 3 blades and a frosted glass light; motor and lamps, 150 VA"
+      }
+    },
+    "people/cadeirante": {
+      "name": "Wheelchair user",
+      "description": "Generic figure of a person in a folding manual wheelchair (24\" wheels, 0.66 m wide, 1.05 m long), with the NBR 9050 0.80 x 1.20 m reference module drawn in plan; to check circulation, turning areas and approach (front towards -Y)"
+    },
+    "people/cidadao-blazer-camiseta": {
+      "name": "Man in a blazer and T-shirt",
+      "description": "Standing person for scale, a man in a dark blazer over a T-shirt and trousers, 1.90 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-blazer-gravata": {
+      "name": "Man in a blazer and tie",
+      "description": "Standing person for scale, a man in a dark blazer, tie and grey trousers, 1.88 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-blusa-branca-saia": {
+      "name": "Woman in a white blouse and skirt",
+      "description": "Standing person for scale, a woman in a white blouse, dark skirt and heels, 1.81 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-calca-clara": {
+      "name": "Woman in light trousers",
+      "description": "Standing person for scale, a woman in a light blouse, red belt and light trousers, 1.80 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-camisa-aberta": {
+      "name": "Man in an open shirt",
+      "description": "Standing person for scale, a man in an open navy blue shirt over a T-shirt and light trousers, 1.88 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-camisa-azul": {
+      "name": "Man in a blue shirt",
+      "description": "Standing person for scale, a man in a blue shirt and black trousers, 1.91 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-camisa-verde": {
+      "name": "Man in a green shirt",
+      "description": "Standing person for scale, a man in an open green shirt over a T-shirt, 1.90 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-saia-clara": {
+      "name": "Woman in a light skirt",
+      "description": "Standing person for scale, a woman in a white blouse and light skirt, 1.80 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-saia-laranja": {
+      "name": "Woman in an orange skirt",
+      "description": "Standing person for scale, a woman in a pink blouse and orange skirt, 1.79 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-saia-vinho": {
+      "name": "Woman in a burgundy skirt",
+      "description": "Standing person for scale, a woman in a light blouse and burgundy skirt, 1.77 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-sueter-vermelho": {
+      "name": "Man in a red sweater",
+      "description": "Standing person for scale, a man in a red sweater and grey trousers, 1.90 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-tailleur": {
+      "name": "Woman in a skirt suit",
+      "description": "Standing person for scale, a woman in a grey skirt suit, 1.81 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-terno-cinza": {
+      "name": "Man in a grey suit",
+      "description": "Standing person for scale, a man in a grey suit and tie, 1.90 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/cidadao-terno-preto": {
+      "name": "Man in a black suit",
+      "description": "Standing person for scale, a man in a black suit and white shirt, 1.92 m tall (front towards -Y). Model \"Citizen NPC Pack 1 Character Lowpoly Mobile\" by 00amza (sketchfab.com/00amza), CC BY 4.0; changed: arms lowered and textures turned into solid colours"
+    },
+    "people/crianca": {
+      "name": "Child",
+      "description": "Generic figure of a standing child of about 6, 1.15 m, for the scale of playgrounds, schools and children's areas"
+    },
+    "people/pessoa-caminhando": {
+      "name": "Person walking",
+      "description": "Generic walking human figure, for scale and circulation, 1.72 m: long-sleeved shirt and trousers (front towards -Y)"
+    },
+    "people/pessoa-em-pe": {
+      "name": "Person standing",
+      "description": "Generic standing human figure for scale, 1.75 m: T-shirt, jeans and trainers (front towards -Y, origin on the ground between the feet)"
+    },
+    "people/pessoa-em-pe-vestido": {
+      "name": "Person standing in a dress",
+      "description": "Generic standing human figure for scale, 1.65 m, in a dress with long hair (front towards -Y, origin on the ground between the feet)"
+    },
+    "people/pessoa-sentada": {
+      "name": "Person sitting",
+      "description": "Generic seated human figure, to place on chairs and sofas with a 45 cm seat: the origin is on the ground under the hips, which are 7 cm behind it; the feet reach 45 cm in front (front towards -Y)"
+    },
+    "planting/agapanto": {
+      "name": "Agapanthus",
+      "description": "Agapanthus, a clump of strap-like leaves with blue umbels, 0.9 m tall, Ø0.6 m"
+    },
+    "planting/buxinho": {
+      "name": "Boxwood",
+      "description": "Shrub for beds or hedges, 0.5 m tall, Ø0.5 m"
+    },
+    "planting/canteiro-elevado": {
+      "name": "Raised planting bed",
+      "description": "Raised bed of rendered and painted masonry with a concrete coping, filled with topsoil"
+    },
+    "planting/canteiro-meio-fio": {
+      "name": "Planting bed with a curb",
+      "description": "Ground-level planting bed with a precast concrete curb and pine bark mulch, ready for plants"
+    },
+    "planting/canteiro-redondo": {
+      "name": "Round planting bed",
+      "description": "Round planting bed with a concrete edge and white pebble cover, for a tree or a group of plants"
+    },
+    "planting/capim-do-texas": {
+      "name": "Purple fountain grass",
+      "description": "Ornamental grass with purplish leaves and plumes, 1 m tall, Ø0.9 m clump"
+    },
+    "planting/cipreste-italiano": {
+      "name": "Italian cypress",
+      "description": "Conifer, 8 m tall, Ø1.6 m crown"
+    },
+    "planting/forracao-grama-amendoim": {
+      "name": "Perennial peanut ground cover",
+      "description": "Perennial peanut (Arachis repens) ground cover with yellow flowers, 12 cm tall, in a 1 x 1 m tile (repeat it to cover the bed)"
+    },
+    "planting/forracao-grama-preta": {
+      "name": "Mondo grass ground cover",
+      "description": "Mondo grass (Ophiopogon) ground cover in clumps, 20 cm tall, in a 1 x 1 m tile (repeat it to cover the bed)"
+    },
+    "planting/gramado": {
+      "name": "Lawn",
+      "description": "Lawn of turf (emerald zoysia grass) over the ground, 3 cm thick"
+    },
+    "planting/hibisco": {
+      "name": "Hibiscus",
+      "description": "Shrub for beds or hedges, 1.8 m tall, Ø1.5 m"
+    },
+    "planting/ipe-amarelo": {
+      "name": "Yellow ipê",
+      "description": "Tree with a rounded crown, 8 m tall, Ø6 m crown"
+    },
+    "planting/ixora": {
+      "name": "Ixora",
+      "description": "Shrub for beds or hedges, 0.8 m tall, Ø0.8 m"
+    },
+    "planting/jardineira-flores": {
+      "name": "Planter with flowering shrubs",
+      "description": "Rectangular graphite fibreglass planter, 120 x 40 x 40 cm, with three flowering ixoras"
+    },
+    "planting/jeriva": {
+      "name": "Queen palm",
+      "description": "Single-trunk palm, 8 m tall, Ø5 m crown"
+    },
+    "planting/mangueira": {
+      "name": "Mango tree",
+      "description": "Tree with a rounded crown, 12 m tall, Ø12 m crown"
+    },
+    "planting/moreia": {
+      "name": "African iris (Dietes)",
+      "description": "African iris (Dietes), a clump of upright leaves with white flowers, 0.75 m tall, Ø0.6 m"
+    },
+    "planting/oiti": {
+      "name": "Oiti",
+      "description": "Tree with a rounded crown, 10 m tall, Ø10 m crown"
+    },
+    "planting/palmeira-imperial": {
+      "name": "Imperial palm",
+      "description": "Single-trunk palm, 15 m tall, Ø6 m crown"
+    },
+    "planting/palmeira-real-australiana": {
+      "name": "Australian king palm",
+      "description": "Single-trunk palm, 10 m tall, Ø4 m crown"
+    },
+    "planting/pau-brasil": {
+      "name": "Brazilwood",
+      "description": "Tree with a rounded crown, 10 m tall, Ø7 m crown"
+    },
+    "planting/pingo-de-ouro": {
+      "name": "Golden dewdrop",
+      "description": "Shrub for beds or hedges, 1 m tall, Ø1 m"
+    },
+    "planting/pinheiro": {
+      "name": "Pine tree",
+      "description": "Conifer, 12 m tall, Ø5 m crown"
+    },
+    "planting/reseda": {
+      "name": "Crape myrtle",
+      "description": "Tree with a rounded crown, 5 m tall, Ø4 m crown"
+    },
+    "planting/sibipiruna": {
+      "name": "Sibipiruna",
+      "description": "Tree with a rounded crown, 15 m tall, Ø12 m crown"
+    },
+    "planting/tuia-holandesa": {
+      "name": "Lemon cypress",
+      "description": "Conifer, 4 m tall, Ø1.2 m crown"
+    },
+    "planting/vaso-concreto-quadrado": {
+      "name": "Concrete planter with a shrub",
+      "description": "Square exposed concrete planter, 80 x 80 x 80 cm, with a golden dewdrop shrub"
+    },
+    "planting/vaso-fibra-arvore": {
+      "name": "Fibreglass planter with a small tree",
+      "description": "Round graphite fibreglass planter, Ø1.0 m x 0.9 m, with a small ornamental tree (3.3 m tall overall)"
+    },
+    "planting/vaso-planta-40": {
+      "name": "Potted plant Ø40",
+      "description": "Terracotta pot with an ornamental plant"
+    },
+    "planting/vaso-planta-60": {
+      "name": "Potted plant Ø60",
+      "description": "Terracotta pot with an ornamental plant"
+    },
+    "planting/vaso-planta-80": {
+      "name": "Potted plant Ø80",
+      "description": "Terracotta pot with an ornamental plant"
+    },
+    "planting/washingtonia": {
+      "name": "Washingtonia palm",
+      "description": "Single-trunk palm, 12 m tall, Ø4 m crown"
+    },
+    "plumbing/abrigo-gas": {
+      "name": "LPG cylinder shelter",
+      "types": {
+        "Abrigo de gás 2 x P13": "Ventilated concrete shelter for two LPG cylinders with regulator, manifold and shut-off valve (NBR 13523); 13 kg cylinders",
+        "Abrigo de gás 2 x P45": "Ventilated concrete shelter for two LPG cylinders with regulator, manifold and shut-off valve (NBR 13523); 45 kg cylinders"
+      }
+    },
+    "plumbing/aquecedor-gas": {
+      "name": "Tankless gas water heater",
+      "types": {
+        "Aquecedor a gás 15 L/min": "Tankless gas water heater (natural gas or LPG) with forced flue, 15 L/min, 35 x 16 x 55 cm, Ø 60 mm flue; 1/2\" cold water, gas and hot water connections underneath; 127 V general-purpose outlet",
+        "Aquecedor a gás 27 L/min": "Tankless gas water heater (natural gas or LPG) with forced flue, 27 L/min, 37 x 21 x 60 cm, Ø 80 mm flue; 3/4\" cold water, gas and hot water connections underneath; 127 V general-purpose outlet"
+      }
+    },
+    "plumbing/bacia-caixa-acoplada": {
+      "name": "Close-coupled toilet",
+      "types": {
+        "Bacia c/ caixa acoplada": "Standard toilet with a 6 L close-coupled cistern",
+        "Bacia c/ caixa acoplada PNE": "Accessible toilet (seat at 0.46 m)"
+      }
+    },
+    "plumbing/bacia-valvula": {
+      "name": "Toilet with flush valve",
+      "types": {
+        "Bacia c/ válvula de descarga": "Standard toilet with a flush valve",
+        "Bacia c/ válvula de descarga PNE": "Accessible toilet (seat at 0.46 m), with a flush valve"
+      }
+    },
+    "plumbing/banheira": {
+      "name": "Bathtub",
+      "description": "Built-in acrylic bathtub with a front apron, waste with overflow and a wall-mounted mixer"
+    },
+    "plumbing/bebedouro": {
+      "name": "Accessible drinking fountain",
+      "description": "Wall-mounted stainless steel pressure drinking fountain with two basins: one at 1.00 m and an accessible one at 0.90 m with 0.73 m knee clearance, jet valves and a cup filler; chilled water (NBR 9050)"
+    },
+    "plumbing/bide": {
+      "name": "Bidet",
+      "types": {
+        "Bidê": "Ceramic bidet",
+        "Bidê compacto": "Compact ceramic bidet"
+      }
+    },
+    "plumbing/caixa-dagua": {
+      "name": "Polyethylene water tank",
+      "description": "Polyethylene water tank with a lid, float valve and flange adapters"
+    },
+    "plumbing/caixa-gordura": {
+      "name": "Grease trap",
+      "types": {
+        "Caixa de gordura simples Ø40": "Single grease trap, 1 kitchen",
+        "Caixa de gordura dupla Ø60": "Double grease trap, up to 12 kitchens"
+      }
+    },
+    "plumbing/caixa-inspecao": {
+      "name": "Inspection chamber",
+      "description": "Masonry/concrete sewer inspection chamber"
+    },
+    "plumbing/cavalete-hidrometro": {
+      "name": "Water meter assembly",
+      "description": "DN 20 (3/4\") PVC water meter assembly with a ball valve, 1.5 m³/h meter and spool piece, in a concrete housing with a sheet metal door and window, in the boundary wall, following the utility's standard"
+    },
+    "plumbing/chuveiro-eletrico": {
+      "name": "Electric shower",
+      "description": "Point-of-use heating: also connect a 5500 W or 7500 W dedicated outlet point"
+    },
+    "plumbing/coletor-solar": {
+      "name": "Solar water-heating collector",
+      "description": "Flat-plate solar collector for water heating, aluminium case with glass and a copper-fin absorber plate, on a tilted stand; tilt ≈ latitude + 10° (NBR 15569)"
+    },
+    "plumbing/conjunto-chuveiro": {
+      "name": "Shower set with hand shower",
+      "description": "Wall-mounted shower set: concealed single-lever mixer with diverter, wall arm with a round overhead shower, and a hand shower on a slide rail with hose, chrome fittings; for gas or solar water heating"
+    },
+    "plumbing/ducha-higienica": {
+      "name": "Bidet sprayer",
+      "types": {
+        "Ducha higiênica 1,2 m": "Chrome bidet sprayer with a quarter-turn valve, stainless steel hose and wall holder (1.20 m hose)",
+        "Ducha higiênica 1,5 m": "Chrome bidet sprayer with a quarter-turn valve, stainless steel hose and wall holder (1.50 m hose)"
+      }
+    },
+    "plumbing/gabinete-banheiro": {
+      "name": "Bathroom vanity with basin",
+      "description": "Two-door bathroom vanity on legs, with a ceramic top and integrated basin"
+    },
+    "plumbing/lavadora-frontal": {
+      "name": "Front-load washer-dryer",
+      "types": {
+        "Lava e seca 11 kg 60 x 60 x 85 cm": "11 kg front-load washer-dryer; cold water and drain point; provide an 1800 VA dedicated outlet",
+        "Lava e seca 13 kg 63 x 67 x 89 cm": "13 kg front-load washer-dryer; cold water and drain point; provide a 2000 VA dedicated outlet"
+      }
+    },
+    "plumbing/lavatorio-bancada": {
+      "name": "Washbasin with countertop",
+      "description": "Undermount basin in a granite countertop"
+    },
+    "plumbing/lavatorio-cuba-apoio": {
+      "name": "Vessel basin on a floating countertop",
+      "description": "Floating white quartz countertop with a round ceramic vessel basin (Ø 38 cm), tall single-lever mixer, click waste and chrome bottle trap; the rim of the basin is 92 cm above the floor"
+    },
+    "plumbing/lavatorio-suspenso": {
+      "name": "Wall-hung washbasin",
+      "types": {
+        "Lavatório suspenso 45 cm": "Wall-hung ceramic washbasin",
+        "Lavatório suspenso 55 cm": "Wall-hung ceramic washbasin",
+        "Lavatório suspenso c/ semicoluna 45 cm": "Wall-hung ceramic washbasin with a half pedestal that hides the trap"
+      }
+    },
+    "plumbing/maquina-lavar-roupa": {
+      "name": "Washing machine",
+      "types": {
+        "Máquina de lavar 12 kg": "Cold water and drain point; provide a 1000 VA dedicated outlet",
+        "Máquina de lavar 17 kg": "Cold water and drain point; provide a 1500 VA dedicated outlet"
+      }
+    },
+    "plumbing/mictorio": {
+      "name": "Urinal",
+      "types": {
+        "Mictório sifonado": "Ceramic urinal with a pressure valve",
+        "Mictório sifonado compacto": "Compact ceramic urinal with an integral trap"
+      }
+    },
+    "plumbing/misturador-cozinha": {
+      "name": "Kitchen mixer with pull-out spray",
+      "description": "Deck-mounted single-lever kitchen mixer with a tall arched spout and a two-jet pull-out spray, chrome-plated brass; Elevacao is the height of the countertop"
+    },
+    "plumbing/pia-cozinha": {
+      "name": "Kitchen sink with countertop",
+      "description": "Granite countertop with a stainless steel sink and a cabinet"
+    },
+    "plumbing/purificador-agua": {
+      "name": "Water purifier",
+      "types": {
+        "Purificador refrigerado 27 x 31 x 40 cm": "Compressor-cooled water purifier, countertop or wall-mounted, room-temperature, cool and chilled water; filter on the side; provide a cold water point and a general-purpose outlet",
+        "Purificador compacto 22 x 27 x 35 cm": "Compact water purifier cooled by a thermoelectric plate, countertop or wall-mounted, room-temperature and chilled water; filter on the side"
+      }
+    },
+    "plumbing/reservatorio-termico": {
+      "name": "Solar hot-water tank",
+      "description": "Horizontal stainless steel hot-water tank insulated with polyurethane, aluminium cladding, backup electric heater with thermostat, for low-pressure solar water heating (NBR 15569)"
+    },
+    "plumbing/tanque": {
+      "name": "Laundry sink",
+      "description": "Ceramic laundry sink on a pedestal"
+    },
+    "plumbing/tanquinho": {
+      "name": "Semi-automatic washer",
+      "types": {
+        "Tanquinho 10 kg": "10 kg semi-automatic washer, 52 x 55 x 90 cm, central agitator and timer; cold water and drain point; general-purpose outlet",
+        "Tanquinho 15 kg": "15 kg semi-automatic washer, 56 x 60 x 97 cm, central agitator and timer; cold water and drain point; general-purpose outlet"
+      }
+    },
+    "railings/guarda-corpo-cabos": {
+      "name": "Cable railing",
+      "types": {
+        "Cabos de aço 1,10 m": "40x40 mm stainless steel posts at most 1.2 m apart, 10 Ø 4 mm stainless steel cables tensioned by threaded terminals, 90x35 mm wooden handrail; horizontal members can be climbed: check NBR 14718 where there are children; runs of up to 6 m",
+        "Tubos horizontais 1,10 m": "40x40 mm stainless steel posts at most 1.2 m apart, 9 Ø 16 mm stainless steel tubes passing through them, 90x35 mm wooden handrail; horizontal members can be climbed: check NBR 14718 where there are children; runs of up to 6 m"
+      }
+    },
+    "railings/guarda-corpo-gradil": {
+      "name": "Picket railing",
+      "types": {
+        "Gradil 1,10 m": "Painted steel railing: 50x50 mm posts at most 1.5 m apart on anchored base plates, 60x30 mm flat handrail, 20x20 mm pickets with gaps of up to 10 cm (NBR 14718); runs of up to 6 m",
+        "Gradil 1,30 m": "Painted steel railing: 50x50 mm posts at most 1.5 m apart on anchored base plates, 60x30 mm flat handrail, 20x20 mm pickets with gaps of up to 10 cm (NBR 14718); runs of up to 6 m; the height for pools and mezzanines"
+      }
+    },
+    "railings/guarda-corpo-mureta": {
+      "name": "Parapet wall railing",
+      "types": {
+        "Mureta 1,10 m": "Rendered 15 cm masonry parapet wall with a granite coping with drip grooves",
+        "Mureta 0,40 m com vidro": "Rendered 40 cm masonry upstand with a granite coping, 8+8 mm laminated tempered glass in an aluminium U-channel and a stainless steel handrail up to 1.10 m",
+        "Mureta 0,40 m com gradil": "Rendered 40 cm masonry upstand with a granite coping, and a painted steel railing with pickets every 12 cm up to 1.10 m"
+      }
+    },
+    "railings/guarda-corpo-vidro-perfil": {
+      "name": "Frameless glass railing",
+      "description": "10+10 mm laminated tempered glass set in an aluminium U-channel fixed to the floor, with gaskets and shims, and a stainless steel U-handrail on top of the glass; panels of up to 1.2 m, runs of up to 6 m"
+    },
+    "railings/guarda-corpo-vidro-torres": {
+      "name": "Glass railing with posts",
+      "description": "Ø 2\" stainless steel posts at most 1.2 m apart, 8+8 mm laminated tempered glass held by stainless steel clamps, Ø 2\" stainless steel tubular handrail; runs of up to 6 m"
+    },
+    "signage/numero-predial": {
+      "name": "House number plate",
+      "types": {
+        "Número predial 25 x 15 cm": "House number plate of 4 mm black acrylic, 25 x 15 cm, with the number and street name in 2 mm raised white letters, fixed to the facade at 1.80 m; number and street name editable on each plate",
+        "Número predial 40 x 25 cm": "House number plate, 40 x 25 cm, for set-back facades"
+      }
+    },
+    "signage/placa-advertencia": {
+      "name": "Warning sign",
+      "types": {
+        "Placa de advertência 60 cm": "Diamond-shaped warning sign, 60 cm sides, yellow background and black border in reflective sheeting, on a galvanised steel post with 2.10 m clearance; the symbol (text, speed hump, bend, crossroads, two-way traffic) and the two lines of text are editable on each sign",
+        "Placa de advertência 45 cm": "Warning sign, 45 cm sides, for local streets and gated communities",
+        "Placa de advertência 75 cm": "Warning sign, 75 cm sides, for arterial roads",
+        "Placa de advertência 90 cm": "Warning sign, 90 cm sides, for highways"
+      }
+    },
+    "signage/placa-de-a-preferencia": {
+      "name": "Give way sign",
+      "types": {
+        "Placa Dê a preferência 75 cm": "R-2 give way sign: downward-pointing triangle, 75 cm sides, red border and white background in reflective sheeting, on a galvanised steel post with 2.10 m clearance",
+        "Placa Dê a preferência 90 cm": "Triangular R-2 sign, 90 cm sides",
+        "Placa Dê a preferência 1,00 m": "Triangular R-2 sign, 1.00 m sides, for highways"
+      }
+    },
+    "signage/placa-equipamento-incendio": {
+      "name": "Fire equipment sign",
+      "types": {
+        "Placa de equipamento de incêndio 32 x 16 cm": "Red PVC fire equipment sign (ABNT NBR 13434), 32 x 16 cm, with white text, fixed to the wall above the equipment; the two lines (EXTINTOR, HIDRANTE, ALARME, PÓ ABC, CO2...) and the arrow are editable on each sign",
+        "Placa de equipamento de incêndio 24 x 12 cm": "Fire equipment sign, 24 x 12 cm",
+        "Placa de equipamento de incêndio 48 x 24 cm": "Fire equipment sign, 48 x 24 cm"
+      }
+    },
+    "signage/placa-estacionamento": {
+      "name": "Regulated parking sign",
+      "types": {
+        "Placa estacionamento 50 cm com informação": "50 cm R-6b regulated parking sign with a 50 x 40 cm supplementary plate below (CONTRAN Resolution 965/2022), on a galvanised steel post; the three lines of the plate (VAGA EXCLUSIVA, IDOSO, PcD, CARGA E DESCARGA, hours...) and the access symbol are editable on each sign",
+        "Placa estacionamento 60 cm com informação": "60 cm R-6b sign with a 60 x 45 cm supplementary plate"
+      }
+    },
+    "signage/placa-identificacao": {
+      "name": "Tactile room sign with braille",
+      "types": {
+        "Placa de identificação 30 x 15 cm": "Room sign of 3 mm white acrylic, 30 x 15 cm, with 1 mm raised text and its braille transcription (ABNT NBR 9050), fixed to the wall 1.30 m above the floor; the two lines of text are editable on each sign and the braille follows the text",
+        "Placa de identificação 20 x 10 cm": "Tactile room sign, 20 x 10 cm, 2 cm letters, for doors",
+        "Placa de identificação 40 x 20 cm": "Tactile room sign, 40 x 20 cm, 3.5 cm letters"
+      }
+    },
+    "signage/placa-orientacao": {
+      "name": "Guide sign",
+      "types": {
+        "Placa de orientação 1,00 x 0,50": "Green destination guide sign, 1.00 x 0.50 m, with a white border and rounded corners, reflective sheeting on galvanised sheet with mounting rails, on one post (two from 1.30 m wide) with 2.10 m clearance; up to three lines of text and the arrow are editable on each sign",
+        "Placa de orientação 0,60 x 0,30": "Green destination guide sign, 0.60 x 0.30 m, for gated communities, car parks and internal roads",
+        "Placa de orientação 2,00 x 1,00": "Green destination guide sign, 2.00 x 1.00 m, on two posts",
+        "Placa de orientação 3,00 x 1,50": "Green destination guide sign, 3.00 x 1.50 m, on two posts, for arterial roads"
+      }
+    },
+    "signage/placa-pare": {
+      "name": "STOP sign",
+      "types": {
+        "Placa PARE 60 cm": "R-1 stop sign: red octagon, 60 cm across flats, white border and legend in reflective sheeting, on a galvanised steel post with 2.10 m clearance; the legend is editable (PARE, STOP...)",
+        "Placa PARE 80 cm": "Octagonal R-1 sign, 80 cm across flats",
+        "Placa PARE 1,00 m": "Octagonal R-1 sign, 1.00 m across flats, for highways"
+      }
+    },
+    "signage/placa-regulamentacao": {
+      "name": "Regulatory sign",
+      "types": {
+        "Placa circular 50 cm": "50 cm circular regulatory sign of galvanised sheet with reflective sheeting, red border and white background, on a galvanised steel post with 2.10 m clearance; the symbol (speed limit, no parking, no stopping, no turn, no entry...) and the value and unit (40 km/h, 10 t, 3.5 m...) are editable on each sign",
+        "Placa circular 60 cm": "60 cm circular regulatory sign, 2.10 m clearance",
+        "Placa circular 75 cm": "75 cm circular regulatory sign, for arterial roads and highways",
+        "Placa circular 1,00 m": "1.00 m circular regulatory sign, for expressways"
+      }
+    },
+    "signage/placa-saida-emergencia": {
+      "name": "Emergency exit sign",
+      "types": {
+        "Placa de saída de emergência 32 x 16 cm": "Green photoluminescent PVC emergency exit sign (ABNT NBR 13434), 32 x 16 cm, with white text and arrow, fixed to the wall at 2.10 m; the text (SAÍDA, SAÍDA DE EMERGÊNCIA, ROTA DE FUGA...) and the arrow are editable on each sign",
+        "Placa de saída de emergência 24 x 12 cm": "Emergency exit sign, 24 x 12 cm",
+        "Placa de saída de emergência 48 x 24 cm": "Emergency exit sign, 48 x 24 cm"
+      }
+    },
+    "signage/placa-servicos": {
+      "name": "Services sign",
+      "types": {
+        "Placa de serviços 1,00 x 0,50": "Blue services and attractions sign, 1.00 x 0.50 m, with a white border and rounded corners, reflective sheeting on galvanised sheet with mounting rails, on one post (two from 1.30 m wide) with 2.10 m clearance; up to three lines of text and the arrow are editable on each sign",
+        "Placa de serviços 0,60 x 0,30": "Blue services sign, 0.60 x 0.30 m, for gated communities, car parks and internal roads",
+        "Placa de serviços 2,00 x 1,00": "Blue services sign, 2.00 x 1.00 m, on two posts",
+        "Placa de serviços 3,00 x 1,50": "Blue services sign, 3.00 x 1.50 m, on two posts, for arterial roads"
+      }
+    },
+    "site/area-zebrada": {
+      "name": "Hatched no-parking area",
+      "types": {
+        "Área zebrada 5,00 x 2,50": "No parking or stopping area marking (yellow hatching): 0.10 m outline and 0.30 m stripes at 45°, 5.00 x 2.50 m; stripes, spacing and angle adjustable",
+        "Área zebrada 10,00 x 3,00": "Yellow hatching, 10.00 x 3.00 m, 0.40 m stripes at 45°",
+        "Área zebrada 2,50 x 2,50": "Square yellow hatching, 2.50 m, in front of gates and hydrants"
+      }
+    },
+    "site/balanco": {
+      "name": "Swing",
+      "types": {
+        "Balanço 2 lugares": "Two-seat swing of painted steel tube with A-frame legs, top bar at 2.20 m, steel chains and rubber seats 45 cm above the ground",
+        "Balanço 2 lugares infantil": "Two-seat children's swing with the top bar at 1.90 m"
+      }
+    },
+    "site/balizador-aco": {
+      "name": "Steel bollard",
+      "types": {
+        "Balizador de aço 90 cm": "114 mm galvanised steel tube bollard, 90 cm tall, domed top, fixing flange and two yellow reflective bands",
+        "Balizador de aço 1,10 m": "Steel bollard, 1.10 m, for manoeuvring areas",
+        "Balizador de aço 75 cm": "Steel bollard, 76 mm and 75 cm, for sidewalks"
+      }
+    },
+    "site/banco-praca": {
+      "name": "Park bench",
+      "types": {
+        "Banco de praça 1,80 m": "Park bench with concrete supports and a seat of five treated wood slats 45 cm above the ground, 1.80 m; the reclined backrest (three slats on concrete uprights) can be removed on each bench",
+        "Banco de praça 2,40 m": "Park bench, 2.40 m, with a middle support",
+        "Banco de praça 1,20 m": "Short park bench, 1.20 m"
+      }
+    },
+    "site/batente-estacionamento": {
+      "name": "Parking wheel stop",
+      "types": {
+        "Batente borracha 50 cm": "Rubber parking wheel stop, 50 x 15 x 10 cm, with two yellow reflective bands and two countersunk holes for anchors; the length runs along X, the vehicle arrives from -Y",
+        "Batente borracha 60 cm": "Rubber wheel stop, 60 x 15 x 10 cm",
+        "Batente borracha 1,00 m": "Rubber wheel stop, 1.00 m x 15 x 10 cm, for both wheels of motorcycles or carts",
+        "Batente borracha 1,80 m": "Continuous rubber wheel stop, 1.80 m x 18 x 12 cm, for both wheels of a car"
+      }
+    },
+    "site/bicicletario": {
+      "name": "Bike rack",
+      "types": {
+        "Bicicletário 3 suportes": "Bike rack of inverted-U stands in 50 mm galvanised steel tube, 75 cm tall and 70 cm wide, set in the ground every 80 cm; each stand holds two bicycles (6 spaces)",
+        "Bicicletário 5 suportes": "Bike rack of five inverted-U stands (10 spaces)",
+        "Bicicletário 1 suporte": "One inverted-U stand (2 spaces)"
+      }
+    },
+    "site/coletores-reciclaveis": {
+      "name": "Recycling bins",
+      "description": "Set of four 50 L polyethylene bins in the CONAMA Resolution 275/2001 colours (blue paper, red plastic, green glass, yellow metal) in a galvanised steel frame; the labels are editable on each set"
+    },
+    "site/de-a-preferencia": {
+      "name": "Give way floor marking",
+      "types": {
+        "Dê a preferência 1,50 x 3,60": "Triangular give way road marking, 1.50 x 3.60 m, with a 0.20 m outline, pointing at the driver, and the dashed give way line ahead of it; the origin is the middle of the line",
+        "Dê a preferência 1,00 x 2,40 cheio": "Solid give way triangle, 1.00 x 2.40 m, without the line, for local streets and car parks"
+      }
+    },
+    "site/faixa-pedestres": {
+      "name": "Pedestrian crossing",
+      "types": {
+        "Faixa de pedestres 4,00 m via 7,00 m": "Zebra pedestrian crossing (FTP-1): 0.40 m white bars every 1.00 m parallel to the traffic, a 4.00 m crossing on a 7.00 m road; traffic runs along Y; each crossing can be switched to parallel lines (FTP-2)",
+        "Faixa de pedestres 3,00 m via 7,00 m": "3.00 m zebra crossing (minimum width) on a 7.00 m road",
+        "Faixa de pedestres 4,00 m com retenção": "4.00 m zebra crossing with 0.40 m stop lines 1.60 m away on both sides, 7.00 m road",
+        "Faixa de pedestres 3,00 m via 3,50 m": "3.00 m zebra crossing over a single 3.50 m lane (car parks and local streets)"
+      }
+    },
+    "site/frade-concreto": {
+      "name": "Concrete bollard",
+      "types": {
+        "Frade de concreto 60 cm": "Cylindrical concrete bollard, 26 cm in diameter and 60 cm tall, domed top and a yellow band, to protect sidewalks and pedestrian areas",
+        "Frade de concreto 80 cm": "Concrete bollard, 30 cm in diameter and 80 cm tall",
+        "Frade de concreto 45 cm": "Low concrete bollard, 24 cm in diameter and 45 cm tall"
+      }
+    },
+    "site/legenda-pare": {
+      "name": "STOP legend with stop line",
+      "types": {
+        "PARE 1,60 m faixa 3,50 m": "PARE (stop) legend in 1.60 m letters before a 0.40 m stop line on a 3.50 m lane (roads up to 80 km/h); the origin is the middle of the line, the driver arrives from -Y; the text is editable",
+        "PARE 2,40 m faixa 3,60 m": "PARE legend in 2.40 m letters (roads above 80 km/h) before a 0.50 m stop line on a 3.60 m lane",
+        "PARE 0,80 m estacionamento": "0.80 m PARE legend for car parks and internal roads, with a 0.30 m stop line on a 3.00 m lane"
+      }
+    },
+    "site/legenda-piso": {
+      "name": "Floor legend",
+      "types": {
+        "Legenda 1,60 m": "Road marking text in elongated 1.60 m letters (roads up to 80 km/h): ESCOLA, DEVAGAR, ÔNIBUS, TÁXI, CARGA E DESCARGA...; up to three lines of text editable on each one, the first nearest the driver",
+        "Legenda 2,40 m": "Road marking text in 2.40 m letters (roads above 80 km/h); editable text",
+        "Legenda 0,60 m estacionamento": "Small marking text for car parks and internal areas, 0.60 m letters (SAÍDA, ENTRADA, VISITANTE...); editable text"
+      }
+    },
+    "site/lixeira": {
+      "name": "Litter bin",
+      "types": {
+        "Lixeira de praça 60 L": "Painted steel litter bin, cylindrical basket 40 cm in diameter (60 L) with its opening 85 cm above the ground, on a galvanised steel post",
+        "Lixeira de praça 100 L": "Litter bin, 100 L, 46 cm basket",
+        "Lixeira de praça 40 L": "Litter bin, 40 L, 34 cm basket, for narrow sidewalks"
+      }
+    },
+    "site/lombada": {
+      "name": "Speed hump",
+      "types": {
+        "Lombada tipo A 3,70 m": "Type A speed hump (CONTRAN Resolution 600/2016): 3.70 m in the direction of traffic and 8 cm high, curved, on a 7.00 m road, with yellow stripes at 45° painted on it; traffic runs along Y",
+        "Lombada tipo B 1,50 m": "Type B speed hump (CONTRAN Resolution 600/2016): 1.50 m and 6 cm high, for local streets, on a 7.00 m road",
+        "Lombada estacionamento 0,90 m": "Speed bump, 0.90 m and 5 cm, for car parks and gated communities, 3.00 m lane"
+      }
+    },
+    "site/mesa-piquenique": {
+      "name": "Picnic table",
+      "types": {
+        "Mesa de piquenique 1,80 m": "Treated wood picnic table with fixed benches on both sides: 1.80 x 0.70 m top at 75 cm and benches at 45 cm, A-frame legs; for 6 people",
+        "Mesa de piquenique 2,40 m": "Picnic table, 2.40 m, for 8 people"
+      }
+    },
+    "site/pergolado": {
+      "name": "Pergola",
+      "types": {
+        "Pergolado 3,00 x 3,00": "Treated wood pergola, 3.00 x 3.00 m: 15 x 15 cm posts, cantilevered double 6 x 20 cm beams and 5 x 15 cm rafters every 40 cm, with 2.60 m clear height to the beams",
+        "Pergolado 4,00 x 3,00": "Pergola, 4.00 x 3.00 m",
+        "Pergolado 6,00 x 3,50": "Pergola, 6.00 x 3.50 m, with intermediate posts"
+      }
+    },
+    "site/piso-tatil-alerta": {
+      "name": "Tactile warning paving",
+      "types": {
+        "Piso tátil de alerta 1,00 x 0,25": "Tactile warning paving (ABNT NBR 16537) of 25 x 25 cm yellow concrete tiles laid flush with the floor, the 4 mm relief above it; a 1.00 x 0.25 m strip (the length runs along Y, the walking direction); the relief can be changed on each strip",
+        "Piso tátil de alerta 1,00 x 1,00": "Tactile warning paving over a 1.00 x 1.00 m area",
+        "Piso tátil de alerta 0,25 x 1,00": "Tactile warning paving in a 0.25 x 1.00 m strip along Y"
+      }
+    },
+    "site/piso-tatil-direcional": {
+      "name": "Tactile guidance paving",
+      "types": {
+        "Piso tátil direcional 1,00 x 0,25": "Tactile guidance paving (ABNT NBR 16537) of 25 x 25 cm yellow concrete tiles laid flush with the floor, the 4 mm relief above it; a 1.00 x 0.25 m strip (the length runs along Y, the walking direction); the relief can be changed on each strip",
+        "Piso tátil direcional 1,00 x 1,00": "Tactile guidance paving over a 1.00 x 1.00 m area",
+        "Piso tátil direcional 0,25 x 1,00": "Tactile guidance paving in a 0.25 x 1.00 m strip along Y"
+      }
+    },
+    "site/poste-iluminacao": {
+      "name": "Street light",
+      "types": {
+        "Poste de iluminação 6 m": "6 m tapered galvanised steel street light pole with a 1.50 m curved arm and an LED luminaire, on a base plate; the luminaire reaches out towards -Y (over the road)",
+        "Poste de iluminação 9 m": "9 m tapered pole with a 2.00 m arm, for collector roads",
+        "Poste de iluminação 4 m": "4 m pole with a 0.80 m arm, for squares, gated communities and car parks"
+      }
+    },
+    "site/seta-direcional": {
+      "name": "Lane arrow",
+      "types": {
+        "Seta 5,00 m": "5.00 m lane direction arrow, elongated for the driver to read; the movement (straight ahead, turn right or left, ahead or right, ahead or left, right or left, U-turn) is chosen on each arrow",
+        "Seta 7,50 m": "7.50 m lane arrow, for faster roads; movement chosen on each arrow",
+        "Seta estacionamento 2,50 m": "Slightly elongated 2.50 m arrow, for the direction of travel in car parks; movement chosen on each arrow"
+      }
+    },
+    "site/simbolo-piso": {
+      "name": "Floor symbol",
+      "types": {
+        "Símbolo bicicleta 1,20 m": "Bicycle pictogram for cycle lanes and paths, 1.20 m wide, the bicycle side-on with its top towards +Y; each symbol can be switched to the international symbol of access (ABNT NBR 9050)",
+        "Símbolo bicicleta alongado 1,00 m": "1.00 m bicycle pictogram stretched 2 times in the direction of traffic, for a moving cyclist to read"
+      }
+    },
+    "site/tacha-refletiva": {
+      "name": "Reflective road stud",
+      "types": {
+        "Tacha bidirecional 10 x 10 cm": "Two-way yellow resin reflective road stud, 10 x 10 cm and 1.8 cm high, with a reflector on each sloped face (for both directions of traffic along Y)",
+        "Tachão bidirecional 15 x 25 cm": "Large two-way yellow resin reflective road stud, 15 x 25 cm and 4.6 cm high, for channelling and separating traffic"
+      }
+    },
+    "site/vaga-estacionamento": {
+      "name": "Parking space",
+      "types": {
+        "Vaga 2,50 x 5,00": "Perpendicular parking space, 2.50 x 5.00 m, marked by 10 cm white lines; on each space the number, legend (IDOSO, MOTO, VISITANTE...) and marking (sides, U or rectangle) are editable",
+        "Vaga 2,30 x 4,50": "Compact perpendicular space, 2.30 x 4.50 m; number, legend and marking editable on each space",
+        "Vaga 45° 2,50 x 5,00": "Angled space at 45° to the aisle, 2.50 m between lines and 5.00 m long; number, legend and marking editable",
+        "Vaga 60° 2,50 x 5,00": "Angled space at 60° to the aisle, 2.50 m between lines and 5.00 m long; number, legend and marking editable",
+        "Vaga paralela 5,50 x 2,20": "Parallel space along the curb, 5.50 m along the road and 2.20 m wide; the entrance (-Y) is the road side",
+        "Vaga moto 1,00 x 2,00": "Motorcycle space, 1.00 x 2.00 m (write MOTO in the legend)"
+      }
+    },
+    "site/vaga-pcd": {
+      "name": "Accessible parking space",
+      "types": {
+        "Vaga PcD 2,50 x 5,00": "Parking space reserved for people with disabilities (CONTRAN Resolution 965/2022, ABNT NBR 9050): 2.50 x 5.00 m with an extra hatched 1.20 m access aisle and the international symbol of access in white on a 1.20 m blue square; the aisle can be on the right, the left or both sides; number and legend editable",
+        "Vaga PcD 3,70 x 5,00 sem faixa": "Accessible space, 3.70 x 5.00 m, with the access area included in the space itself (no hatched aisle)"
+      }
+    },
+    "site/velocidade-piso": {
+      "name": "Speed limit floor marking",
+      "types": {
+        "Velocidade 1,60 m": "Speed limit road marking: 1.60 m digits followed by km/h, in the direction of traffic; speed (30, 40, 50, 60...) and unit editable on each one",
+        "Velocidade 2,40 m": "Speed limit road marking with 2.40 m digits, for roads above 80 km/h",
+        "Velocidade 0,80 m estacionamento": "Speed for car parks and gated communities (10, 20 km/h), 0.80 m digits"
+      }
+    },
+    "vehicles/bicicleta": {
+      "name": "Urban bicycle",
+      "description": "Generic urban bicycle, 26\" wheels, steel diamond frame, rigid fork, flat handlebar, single chainring and kickstand: 1.78 m long, 0.62 m wide at the handlebar, 1.05 m tall; for bike racks, garages and parking studies (front towards -Y, origin on the ground midway between the axles)"
+    },
+    "vehicles/caminhonete": {
+      "name": "Double-cab pickup",
+      "description": "Generic mid-size double-cab pickup: 5.30 m long, 1.86 m wide (2.06 m at the mirrors), 1.82 m tall, 3.10 m wheelbase, 245/70 R16 tyres, bed with a tonneau cover; front towards -Y, origin on the ground midway between the axles"
+    },
+    "vehicles/carro-hatch": {
+      "name": "Hatchback car",
+      "description": "Generic compact five-door hatchback: 3.90 m long, 1.72 m wide (1.92 m at the mirrors), 1.48 m tall, 2.50 m wheelbase, 185/65 R15 tyres; front towards -Y, origin on the ground midway between the axles; for parking studies, garages and facades"
+    },
+    "vehicles/carro-sedan": {
+      "name": "Sedan car",
+      "description": "Generic mid-size four-door sedan: 4.60 m long, 1.78 m wide (1.98 m at the mirrors), 1.46 m tall, 2.70 m wheelbase, 205/55 R16 tyres, separate boot; front towards -Y, origin on the ground midway between the axles"
+    },
+    "vehicles/carro-suv": {
+      "name": "Compact SUV",
+      "description": "Generic compact sport utility vehicle (SUV): 4.45 m long, 1.84 m wide (2.04 m at the mirrors), 1.72 m tall with the roof rack, 2.66 m wheelbase, 215/60 R17 tyres, higher ground clearance; front towards -Y, origin on the ground midway between the axles"
+    },
+    "vehicles/moto-custom": {
+      "name": "Cruiser motorcycle",
+      "description": "Generic cruiser motorcycle, 1600 cm³ air-cooled V-twin, belt final drive; 2.39 m long, 0.85 m wide at the mirrors, 1.665 m wheelbase, 21\" and 16\" spoked wheels, seat at 0.68 m; movable handlebar (AnguloGuidao) and kickstand (Descanso)"
+    },
+    "windows/janela-abrir": {
+      "name": "Wooden casement window",
+      "description": "Two-leaf casement window, wood and glass"
+    },
+    "windows/janela-basculante": {
+      "name": "Hopper window",
+      "description": "Aluminium and glass hopper window, three sashes, for a bathroom or laundry"
+    },
+    "windows/janela-correr": {
+      "name": "Aluminium sliding window",
+      "description": "Two-leaf aluminium sliding window"
+    },
+    "windows/janela-fixa": {
+      "name": "Fixed window",
+      "description": "Fixed aluminium and glass window, no opening"
+    },
+    "windows/janela-maxim-ar": {
+      "name": "Aluminium awning window",
+      "description": "Single-sash aluminium awning window, for bathrooms"
+    },
+    "windows/janela-veneziana": {
+      "name": "Sliding window with shutters",
+      "description": "Four-leaf sliding window, two louvred shutters and two glass leaves, for a bedroom"
+    }
+  }
+}

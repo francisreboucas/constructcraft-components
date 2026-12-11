@@ -6,9 +6,9 @@
 // saves the choice and reloads.
 //
 // What comes from the `.ccomp` files stays as written there, in Portuguese:
-// type names and parameter names are what ConstructCraft commands take, and
-// the type descriptions are part of the file. Component names have English
-// display names in i18n/components-en.ts.
+// type names and parameter names are what ConstructCraft commands take. The
+// English component names and type descriptions come from the library's
+// i18n/en.json, through catalog.json (`component_en`, `description_en`).
 
 import { en } from './i18n/en';
 import { pt, type Strings } from './i18n/pt';
