@@ -1,6 +1,6 @@
 (
   format_version: 1,
-  generator: "ConstructCraft 0.12.0",
+  generator: "ConstructCraft 0.16.0",
   component: "Frade de concreto",
   def: (
     kind: Generic,
@@ -189,6 +189,7 @@
         youngs_modulus: Some(25000.0),
         poisson: None,
         compressive_strength: Some(25.0),
+        yield_strength: None,
         tensile_strength: None,
       ),
     ),
@@ -237,6 +238,7 @@
         youngs_modulus: None,
         poisson: None,
         compressive_strength: None,
+        yield_strength: None,
         tensile_strength: None,
       ),
     ),
